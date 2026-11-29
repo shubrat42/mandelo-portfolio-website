@@ -1,0 +1,506 @@
+{
+ "index": [
+  {
+   "slug": "een-website-is-nooit-af",
+   "txt": "NEWS\nEen DCX is nooit af. Ook die van ons niet.\n4 MIN\n16 OKT",
+   "img": "https://mandelo.ams3.digitaloceanspaces.com/94049a8f6dcad06857f96971853e2e14.jpg",
+   "alt": "Portret van Theo van de Kamp, Mandelo",
+   "imageLocal": "/images/articles/card-f4246ecdff.webp"
+  },
+  {
+   "slug": "zoom-in-zoom-out-connect-mandelo-methodology",
+   "txt": "INSPIRATIE\nZoom in, zoom out, connect: zo werkt de Mandelo Methodology\n5 MIN\n16 OKT",
+   "img": "https://mandelo.ams3.digitaloceanspaces.com/6e3bbb0b48245dfb15d1fd570c29e538.webp",
+   "alt": "Collega's in overleg aan tafel",
+   "imageLocal": "/images/articles/card-29b237c870.webp"
+  },
+  {
+   "slug": "hoe-wij-veranderden-in-een-digital-branding-bureau",
+   "txt": "INSPIRATIE\nVan websites naar Digital Customer Experiences: hoe Mandelo veranderde\n4 MIN\n16 OKT",
+   "img": "https://mandelo.ams3.digitaloceanspaces.com/169a6bfff1feb26708f413cde4962d4d.png",
+   "alt": "Aerodynamics: homepage van de website",
+   "imageLocal": "/images/articles/card-676df9d9b1.webp"
+  },
+  {
+   "slug": "peter-vermaas-front-end-developer",
+   "txt": "INTERVIEW\nFront-end developer Peter Vermaas: ‘De merkgedreven aanpak maakt mijn werk verfijnder’\n5 MIN\n16 OKT",
+   "img": "https://mandelo.ams3.digitaloceanspaces.com/b21ff4e975a396818e41336e535dbc0f.jpg",
+   "alt": "Portret van Peter Vermaas, Mandelo",
+   "imageLocal": "/images/articles/card-850edfd5ee.webp"
+  },
+  {
+   "slug": "merkonderzoek-van-vaag-vermoeden-naar-ijzersterk-inzicht",
+   "txt": "INSPIRATIE\nMerkonderzoek: van vaag vermoeden naar ijzersterk inzicht\n4 MIN\n16 OKT",
+   "img": "https://mandelo.ams3.digitaloceanspaces.com/597f8c0595d49ee80514c577e9489376.png",
+   "alt": "Werk van Mandelo voor Novature",
+   "imageLocal": "/images/articles/card-4e144402d2.webp"
+  },
+  {
+   "slug": "de-ins-en-outs-van-een-sterke-merkpersoonlijkheid",
+   "txt": "INSPIRATIE\nDe ins en outs van een sterke merkpersoonlijkheid\n5 MIN\n16 OKT",
+   "img": "https://mandelo.ams3.digitaloceanspaces.com/f363682c63fa841936d2c41355a9315a.webp",
+   "alt": "Collega's aan tafel in het lichte kantoor van Mandelo",
+   "imageLocal": "/images/articles/card-ad8ce5a2e1.webp"
+  }
+ ],
+ "articles": [
+  {
+   "slug": "een-website-is-nooit-af",
+   "title": "Een DCX is nooit af. Ook die van ons niet.",
+   "minutes": "4",
+   "date": "16 OKT",
+   "authorAlt": "Portret van Theo van de Kamp, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/ac8009ba179f840de69d60f151cb105b.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "We vertellen klanten al jaren dat een website nooit af is. Tijd om dat ook op onszelf toe te passen. Mandelo heeft een nieuwe website, een scherper verhaal en een nieuwe manier om onze diensten te laten zien. In dit artikel lees je wat er is veranderd, en waarom."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Waarom nu?",
+     "ps": [
+      "Onze klanten veranderen. De vragen die we krijgen gaan steeds minder over één losse website of een nieuw logo, en steeds vaker over het geheel. Hoe zorg je dat een merk overal dezelfde ervaring geeft, van de eerste zoekopdracht tot het klantportaal? Ons oude verhaal paste daar niet meer bij. Het beschreef wat we maakten, niet wat het oplevert.",
+      "In ons manifest staat het zo: wij zijn ontwikkelaars in ontwikkeling. Alles is work in progress, ook wij. Dus zijn we teruggegaan naar de tekentafel."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Van losse projecten naar DCX",
+     "ps": [
+      "De kern van ons nieuwe verhaal is DCX: Digital Customer Experiences. Een goede ervaring is persoonlijk, moeiteloos en een echte weerspiegeling van je merk. Met precies dezelfde aandacht voor detail, of klanten je nu persoonlijk spreken of online.",
+      "DCX is meer dan CX, UI of UX. Het is de combinatie van alles wat leidt tot die ervaring: geloof in het merk, goed design, goede processen, de juiste technologie en weten wat klanten verwachten. Geen van die ingrediënten werkt los van de andere."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "",
+     "ps": [],
+     "li": [],
+     "img": "https://mandelo.ams3.digitaloceanspaces.com/c8b0f970778e69f8efcb316df7bb3ccb.webp",
+     "imgAlt": "Vergaderruimte van Mandelo in Amersfoort",
+     "imgLocal": "/images/articles/inline-4a001c39c1.webp"
+    },
+    {
+     "h": "Vier fases in plaats van een lange lijst",
+     "ps": [
+      "Op onze oude site stond een lange lijst met diensten. Nu hebben we ze ingedeeld in vier fases, die samen laten zien hoe een merk groeit:",
+      "Niet elke klant doorloopt alle vier. Maar de fases maken wel duidelijk waar je staat en wat de logische volgende stap is."
+     ],
+     "li": [
+      "Strategy: het fundament. Merkstrategie, positionering en weten wie je doelgroepen zijn.",
+      "Brand: de strategie zichtbaar maken, van merkconcept tot visuele identiteit.",
+      "Digital: websites en platformen die het merk waarmaken, van structuur en UX tot websiteontwikkeling.",
+      "Growth: na de livegang blijven we betrokken, met doorlopend design, development en SEO en GEO."
+     ],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Digital made human",
+     "ps": [
+      "Technologie verandert snel. AI helpt ons sneller onderzoeken, meer itereren en slimmer bouwen. Maar AI is voor ons een versneller, geen doel. Juist nu iedereen dezelfde technologie heeft, maken merk, creativiteit en eigenheid het verschil. Daarom blijft de techniek achter de schermen en wordt wat je klanten zien en voelen juist menselijker. Dat noemen we Digital made human."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Gebouwd zoals we dat voor klanten doen",
+     "ps": [
+      "De nieuwe site hebben we gebouwd zoals we dat ook voor klanten doen: op een headless basis met Strapi en Next.js, met herbruikbare bouwblokken die we zelf beheren. Elke dienst heeft een eigen pagina, de site is volledig tweetalig en elke pagina en afbeelding heeft metadata voor goede vindbaarheid. Ook hier geldt: dit is een begin. We blijven bouwen, testen en verbeteren."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Benieuwd wat dit voor jouw merk betekent?",
+     "ps": [
+      "Wil je weten hoe een betere digitale ervaring er voor jouw organisatie uitziet? Lees hoe we werken in de Mandelo Methodology, of plan een kennismaking. We denken graag met je mee."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/author-c3f704de8c.webp"
+  },
+  {
+   "slug": "zoom-in-zoom-out-connect-mandelo-methodology",
+   "title": "Zoom in, zoom out, connect: zo werkt de Mandelo Methodology",
+   "minutes": "5",
+   "date": "16 OKT",
+   "authorAlt": "Portret van Theo van de Kamp, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/ac8009ba179f840de69d60f151cb105b.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "Een goede digitale ervaring voelt moeiteloos. Maar hoe moeitelozer het voelt, hoe meer werk er achter de schermen is gedaan. Dat werk noemen we de Mandelo Methodology: zoom in, zoom out, connect. Zo ziet dat er in de praktijk uit."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zoom in: eerst begrijpen",
+     "ps": [
+      "Elk traject begint met inzoomen. Op je doelen, je klanten en wat zij van je verwachten. Dat doen we niet vanachter een bureau, maar samen met de mensen die het merk dragen: de ondernemer, de directie of het marketingteam.",
+      "Concreet betekent dat een merksessie of discovery-sessie, desk research naar je markt en concurrenten en, waar het helpt, gesprekken met klanten of medewerkers. We leggen vast wat er al werkt, wat moet blijven en wat beter kan. En we spreken vooraf af op welke criteria we straks keuzes maken. Zo gaat het gesprek over richting, niet over smaak."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zoom out: het grotere geheel",
+     "ps": [
+      "Daarna zoomen we uit. Een merk wordt niet alleen ervaren op de homepage, maar in elke stap van de klantreis: een zoekresultaat, een offerte, een formulier, een klantportaal of een telefoongesprek. We kijken hoe merk, design, processen, systemen en technologie daarin samenwerken, en waar ze elkaar in de weg zitten.",
+      "In deze fase ontstaan de klantreizen, de user flows en de structuur van een website of platform. Vaak zien we hier ook kansen die niemand had verwacht. Een koppeling met het CRM die handwerk scheelt, of een merkarchitectuur die orde brengt in een verzameling merken."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "",
+     "ps": [],
+     "li": [],
+     "img": "https://mandelo.ams3.digitaloceanspaces.com/8c50ee2fa9e64d083aee429a4c1d0875.webp",
+     "imgAlt": "Drie collega's werken op de bank met laptops",
+     "imgLocal": "/images/articles/inline-bb4630b938.webp"
+    },
+    {
+     "h": "Connect: alles rond de klant verbinden",
+     "ps": [
+      "Pas als het geheel duidelijk is, gaan we maken. We verbinden de onderdelen rond de klant tot één samenhangende ervaring. Dat kan een nieuwe visuele identiteit zijn, een website, een digitaal platform of de integraties die systemen met elkaar laten praten.",
+      "We werken in duidelijke stappen, met per fase twee feedbackrondes. Websites bouwen we in een stagingomgeving, zodat je meekijkt terwijl alles vorm krijgt. Voor de livegang trainen we je team in het beheer, zodat je zelf verder kunt."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "En dan begint het pas",
+     "ps": [
+      "Een goede digitale ervaring is nooit af. Klanten veranderen, technologie verandert en je organisatie groeit. Daarom zoomen we na de livegang regelmatig opnieuw in. Elk kwartaal plannen we een gesprek, zonder extra kosten, om te kijken wat er speelt en wat de meeste impact heeft. Zo wordt de methodology geen eenmalig traject, maar een ritme."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zelf aan de slag?",
+     "ps": [
+      "Drie vragen om mee te beginnen, ook zonder ons:",
+      "Lastig om te beantwoorden? Dan is inzoomen een goede eerste stap. Plan een kennismaking en we kijken samen waar je staat."
+     ],
+     "li": [
+      "Weet je wat je klanten van je verwachten, en heb je dat ooit aan ze gevraagd?",
+      "Waar in je klantreis haken mensen af, en weet je waarom?",
+      "Werken je merk, je website en je systemen samen, of zit elk op een eigen eiland?"
+     ],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/author-c3f704de8c.webp"
+  },
+  {
+   "slug": "hoe-wij-veranderden-in-een-digital-branding-bureau",
+   "title": "Van websites naar Digital Customer Experiences: hoe Mandelo veranderde",
+   "minutes": "4",
+   "date": "16 OKT",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "In 2014 werd het Nederlandse treinkaartje verleden tijd en kwam de ov-chipkaart. Een idee dat de manier van reizen veranderde. In hetzelfde jaar begon Mandelo. We zagen huisstijlen en websites die beter konden, en wilden organisaties helpen aan een sterke visuele identiteit en website. Sindsdien is er veel veranderd. Dit is ons verhaal."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Begonnen met websites",
+     "ps": [
+      "In onze eerste jaren was de vraag naar websites groot. Design en development werden onze basis, en met de tijd gingen we ons daar steeds meer op richten."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Van website naar merk",
+     "ps": [
+      "Al snel merkten we dat klanten meer nodig hadden dan een mooie website. Vaak ontbrak een goed verhaal. De basics van webdesign werden de norm, en organisaties beseften dat ze een sterk merk nodig hadden om hun doelgroep te raken.",
+      "Dat was ons moment. We vertelden klanten dat hun website een onderdeel is van hun complete merk, niets meer en niets minder. We gingen ze helpen met het fundament van hun merk, en alles wat daarop volgt. Van merkstrategie tot development."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Mensen en cultuur",
+     "ps": [
+      "Die verandering vroeg om nieuwe mensen, op strategie, design en projectmanagement. De juiste specialisten vinden is een van de lastigste en belangrijkste dingen voor een bureau. In 2021 verhuisden we naar Amersfoort, waar ons Creative Lab nu staat. Daar werken strategen, designers en developers samen aan tafel. Geen lange lijnen: de mensen met wie je praat, zijn ook de mensen die het werk maken."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "En nu: Digital Customer Experiences",
+     "ps": [
+      "De digitale wereld is opnieuw veranderd. Klanten verwachten dat een merk overal dezelfde ervaring geeft, online en offline. Daarom werken we vandaag aan DCX: Digital Customer Experiences. Persoonlijk, moeiteloos en een echte weerspiegeling van je merk.",
+      "Onze diensten hebben we ingedeeld in vier fases: Strategy, Brand, Digital en Growth. Van het merkfundament tot websites, platformen en de groei daarna. Technologie, en zeker AI, helpt ons sneller en slimmer te werken, maar is nooit het doel. Wat je klanten zien en voelen, moet juist menselijker worden. Dat noemen we Digital made human.",
+      "Lees meer over onze nieuwe koers in Een website is nooit af. Ook die van ons niet., of bekijk al onze diensten.",
+      "Klaar voor de volgende stap met jouw merk? Plan een kennismaking."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/author-d72c00a886.webp"
+  },
+  {
+   "slug": "peter-vermaas-front-end-developer",
+   "title": "Front-end developer Peter Vermaas: ‘De merkgedreven aanpak maakt mijn werk verfijnder’",
+   "minutes": "5",
+   "date": "16 OKT",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "Peter Vermaas wist als kind al welke kant zijn carrière op zou gaan: die van computers, het internet en websites. In 2018 begon hij als stagiair bij Mandelo, toen nog in Putten. Acht jaar later is hij front-end developer in ons Creative Lab in Amersfoort. Bij de koffiebar praten we over code, merken, een wereldbol vol vissers en techno."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Acht jaar bij Mandelo. Wat is het grootste verschil tussen toen en nu?",
+     "ps": [
+      "Bijna alles. Ik begon als stagiair. Toen werkten we met WordPress en bouwden we websites vooral met templates. Inmiddels werken we headless, met Strapi als CMS en Next.js voor de website. Daardoor zijn we veel flexibeler in de code en kunnen we volledig vrije, interactieve elementen bouwen.",
+      "Ook de klanten zijn veranderd. We werken voor grotere organisaties en maken geen losse websites meer, maar digitale ervaringen die passen bij een goed gedefinieerd merk. Dat maakt alles duidelijker en logischer. En grotere klanten vragen om meer interactie. Dat daagt ons uit om onze skills steeds verder uit te breiden."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Ze noemen je ook weleens Creative Coder. Wat doe je precies?",
+     "ps": [
+      "Als front-end developer vertaal ik ontwerp naar interactieve digitale producten, zoals websites en platformen. Een project begint met de structuur: een sitemap, user flows en wireframes. Daarna geven onze designers het ontwerp kleur, nuance en de uiteindelijke interacties. Dan is het aan mij om het tastbaar te maken.",
+      "Bij Mandelo werken we pixel perfect. Ik zorg dat elk element klopt en dat de code clean en lean is, zodat andere developers er makkelijk mee verder kunnen."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Voor Fish Tales maakte je een interactieve wereldbol. Hoe ontstond dat idee?",
+     "ps": [
+      "Fish Tales werkt rechtstreeks samen met vissers over de hele wereld. Transparantie is waar het merk op gebouwd is. Dan wil je ook laten zien waar die vis vandaan komt. Op de wereldbol zie je precies waar de vissers zich bevinden, en kom je via de kaart bij hun verhaal.",
+      "Daardoor is transparantie niet langer een woord op de verpakking, maar iets wat je echt kunt zien en verkennen. Het is een verhaal geworden. Dat soort projecten vind ik het mooiste: techniek die je niet opvalt, omdat je bezig bent met het verhaal."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "",
+     "ps": [],
+     "li": [],
+     "img": "https://mandelo.ams3.digitaloceanspaces.com/82b0f73708a1bcae9f3977fac4c60239.png",
+     "imgAlt": "Fish Tales: mobiele website met zee op de achtergrond",
+     "imgLocal": "/images/articles/inline-876fa30c12.webp"
+    },
+    {
+     "h": "",
+     "ps": [
+      "Benieuwd naar het resultaat? Bekijk de case van Fish Tales."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Waarom zouden developers bij een bureau als Mandelo moeten werken?",
+     "ps": [
+      "Vanwege de focus op kwaliteit. En de creatieve sfeer en flexibele manier van werken natuurlijk. Het gaat er niet om zoveel mogelijk websites te bouwen, maar om elk project zo goed mogelijk te maken. Elk merk heeft een digitaal verhaal dat moet aansluiten op de doelgroep. Je zorgt dat elk detail klopt met dat verhaal, en die benadering maakt je werk heel verfijnd.",
+      "Daarnaast word je vaak uitgedaagd om te experimenteren met nieuwe technieken. Net als bij die wereldbol voor Fish Tales."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Hoe ontwikkel je je skills?",
+     "ps": [
+      "Het is een dagelijks proces. Als ik een stukje code tegenkom dat ik nog niet ken, wil ik begrijpen hoe het werkt en wat het doet. Code zo kort en helder mogelijk maken is altijd een doel. Wat me altijd heeft getrokken, is animatie en motion. Het brengt een merkidentiteit tot leven en laat de persoonlijkheid van een merk zien."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "De digitale wereld verandert razendsnel. Hoe blijf je bij?",
+     "ps": [
+      "De grootste veranderingen komen vaak uit de development community zelf. Developers delen nieuwe scripts, lossen samen bugs op en maken tools voor elkaar. Daar leer je ontzettend veel van. De uitdaging blijft hetzelfde: websites die interactiever zijn en tegelijk sneller."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Even praktisch: hoe houd je je focus bij al die details?",
+     "ps": [
+      "De hele dag techno, haha. Zo creëer ik mijn eigen zone. Instrumentale muziek helpt me om niet afgeleid te raken en fouten in de code te voorkomen. Met mijn oortjes in hoor ik ook de discussies van collega’s op de achtergrond niet.",
+      "\"Dat was ’m?\", vraagt Peter, terwijl hij zijn zwarte mok weer vult met koffie en verdergaat met zijn werk.",
+      "Wil je samen met Peter en het team werken aan jouw digitale ervaring? Plan een kennismaking."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/author-d72c00a886.webp"
+  },
+  {
+   "slug": "merkonderzoek-van-vaag-vermoeden-naar-ijzersterk-inzicht",
+   "title": "Merkonderzoek: van vaag vermoeden naar ijzersterk inzicht",
+   "minutes": "4",
+   "date": "16 OKT",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "De naam zegt het al. Bij merkonderzoek neem je een merk onder de loep. Ten opzichte van de doelgroep en andere merken. Kortom: het is elk type onderzoek dat je informatie geeft over hoe een merk het doet. Merkonderzoek gaat bijvoorbeeld over hoe bekend je merk is en welke associaties mensen erbij hebben. Met de resultaten heb je goud in handen. En is er werk aan de winkel."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Bezint eer ge begint",
+     "ps": [
+      "Vergelijk het met een eerste koopwoning. Daar doe je een hoop huiswerk voor, want je geeft er tonnen aan uit. Naast de woning bestudeer je ook de huidige markt, loop je een rondje door de buurt en kijk je wat anderen ervan vinden. Zo is het ook in de merkenwereld. Investeren in de branding, marketing en communicatie van je organisatie klinkt als een goed plan. Maar dan wel op basis van feiten en niet op aannames. Daar komt merkonderzoek om de hoek kijken.",
+      "Inzichten in hoe de doelgroep jou en andere merken ziet, zijn als Messi voor Argentinië: waardevol. Ze vertellen precies waar kansen en uitdagingen liggen voor jouw organisatie. Je hoeft niet langer meer aan te voelen hoe je merk ervoor staat. Of te twijfelen: ‘Wat zijn al die inspanningen waard?’ Met de resultaten van goed onderzoek is het antwoord op die vraag simpel: meer! Geen fingerspitzengefühl. Wel een doelgerichte herpositionering, rebranding en nieuwe communicatie-uitingen. Zo zet je niet één weifelende, maar twee zelfverzekerde stappen vooruit."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zo werkt het",
+     "ps": [
+      "Tijdens een merkonderzoek vragen we jouw doelgroepen naar jouw merk én die van de concurrenten. Dat doen we via interviews en surveys. Daarin stellen we o.a. inlevende vragen. Bijvoorbeeld naar de behoeften die ze hebben en de waarden die ze belangrijk vinden. Puur om die doelgroep beter te leren kennen. Andere vragen gaan over geholpen en spontane bekendheid, overweging en voorkeur. Het zijn allemaal punten die iets zeggen over de merkbekendheid, merkvoorkeur en merkassociaties van jou en je concurrenten. Waardevolle informatie, toch?",
+      "Het wordt nog beter. Met het door de wetenschap goedgekeurde protocol voor het meten van ‘brand assets’ kunnen we zelfs je huisstijl ‘meten’. Een brand asset is alles wat een merk in het geheugen van de doelgroep kan activeren. Denk aan logo’s (Appel, Apple), slogans (Just Do It, Nike), verpakkingen (Fles, Dreft), kleuren (blauw-geel, IKEA) en jingles (Kama-jaja-jippie-jippiejee, Hornbach).",
+      "De brand assets van de verschillende merken leggen we 1-voor-1 aan de doelgroep voor. De ondervraagden schrijven per brand asset maximaal drie merken op. Uit die gegevens haal je belangrijke informatie voor welke brand assets je moet houden, uitvergroten, testen of weggooien. Denk je aan een nieuwe huisstijl (rebranding)? Dan is dit dus goede input voor je. Oftewel: merkonderzoek helpt jouw organisatie aan deze drie dingen:"
+     ],
+     "li": [
+      "Inzichten als input voor een nieuwe merkstrategie.",
+      "Een nulmeting zodat je later vast kan stellen of de doelstellingen van de nieuwe merkstrategie, rebranding en toekomstige communicatiecampagnes gehaald zijn.",
+      "Bepalen of de nieuwe merkstrategie en branding op het juiste spoor zitten bij de verschillende doelgroepen."
+     ],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Iets voor jouw merk?",
+     "ps": [
+      "Je hebt nu een idee van wat merkonderzoek is, en wat een organisatie eraan heeft. Bij Mandelo is merkonderzoek vaak de eerste stap van een merkstrategie of positionering. Het zorgt ervoor dat keuzes gebaseerd zijn op feiten in plaats van aannames. Ook bij het in kaart brengen van doelgroepen en klantreizen gebruiken we het. Zetje in de rug nodig? Plan een kennismaking."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/author-d72c00a886.webp"
+  },
+  {
+   "slug": "de-ins-en-outs-van-een-sterke-merkpersoonlijkheid",
+   "title": "De ins en outs van een sterke merkpersoonlijkheid",
+   "minutes": "5",
+   "date": "16 OKT",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "Merken zijn net mensen. Ze hebben - net als wij - een persoonlijkheid: de vaste kern van wie ze zijn. Wil je een succesvol merk bouwen? Zorg dan dat je merkpersoonlijkheid terugkomt in wat je doet, zegt en uitstraalt."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Persoonlijkheid van John Mayer",
+     "ps": [
+      "Neem John Mayer, een bekende artiest uit de VS, als voorbeeld. Sinds 1999 maakte hij negen albums. Bijna allemaal in een ander genre, tijdens andere trends en in een andere tijd. John Mayer werd zelf natuurlijk ook een jaartje ouder. Alles veranderde, maar toch blijft hij o zo herkenbaar. Er moet iets hetzelfde zijn. Het is zijn persoonlijkheid. Die zorgt ervoor dat hij veel over dezelfde thema’s zingt, met dezelfde personen tourt en in de veranderende muziekwereld relevant blijft.",
+      "De persoonlijkheid is dat wat hetzelfde blijft. Dat wat je van binnen bent. Van John Mayer kun je zeggen dat hij een fantasierijke, oprechte en charmante persoonlijkheid heeft. In combinatie met zijn talenten, opvoeding, omgeving en kennis maken die hem de beroemdheid die wij kennen. De persoonlijkheid van John Mayer maakt dat je hem geweldig of vreselijk vindt. Ertussenin mag ook. Interessant, want hetzelfde geldt voor merken."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zelfkennis als sterkste wapen",
+     "ps": [
+      "Merken (organisaties) bestaan uit mensen met een persoonlijkheid. Die mix van mensen - en dus persoonlijkheden - vormt één gedeelde persoonlijkheid. Kortom: merken hebben ook een persoonlijkheid, waardoor je ze geweldig of vreselijk vindt. Ook als ze bijna precies hetzelfde product maken. Het is dat wat een merk zo eigen maakt. Tony’s Chocolonely is bijvoorbeeld mega sociaal, Nike een tikje rebels, ANWB de echte allemansvriend en de ASN bank milieu-minded.",
+      "Geloof ons, die merken ‘faken’ (bijna) niet totdat ze het ‘maken’. Het zit er gewoon in. Waarin? In de mensen die er werken. Hun persoonlijkheden liggen over het algemeen dicht bij elkaar. En als dat niet zo is, dan willen ze zich in ieder geval vormen naar de persoonlijkheid van het merk. Daar raken we een ander punt: hoe weten medewerkers wat de persoonlijkheid van een merk is? Door ‘m - als merk - te bepalen! In de vorm van een schets, archetype, lang verhaal of drie steekwoorden, niets is te gek. Als mensen zich er maar in kunnen vinden (of niet).",
+      "‘Zelfkennis is het begin van alle wijsheid’, geldt dus ook voor de merkpersoonlijkheid. Je kunt er medewerkers mee stroomlijnen, op afwijzen of op selecteren. Ze zeggen niets voor niets: intern beginnen = extern winnen. Weten medewerkers wat de gedeelde persoonlijkheid is? Dan helpt dat een merk om zich beter - en origineel - te uiten in communicatie, symboliek (bijv huisstijl) en gedrag. In je eentje is het soms al een uitdaging om een sterke persoonlijkheid te zijn - bedoelen we vaak mee: uit te stralen. Laat staan voor merken met tientallen, honderden of duizenden verschillende werknemers."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zo bepaal je merkpersoonlijkheid",
+     "ps": [
+      "Net noemden we het al: het maakt niet heel veel uit hoe je een merkpersoonlijkheid bepaalt. Er zijn natuurlijk wel veel gebruikte methodes. Hier wat ideeën om je op weg te helpen:"
+     ],
+     "li": [
+      "Bepaal dat karakter (synoniem) niet vanuit een ivoren torentje. Vraag mensen binnen je organisatie hoe zij de persoonlijkheid van jouw merk zien.",
+      "Ken je die uitspraak: ’Ik word ik in het aangezicht van de ander.’? Nu wel. Hij komt van de filosoof Emmanuel Levinas. Treffender kan het niet. Vraag aan klanten, onbekenden, vrienden en familie hoe zij de persoonlijkheid van jouw merk zien.",
+      "Gebruik het merkpersoonlijkheidsmodel van Aaker. Volgens dat model, gebaseerd op goed onderzoek, zijn er vijf dimensies van een merkpersoonlijkheid te bepalen. Oprechtheid, opwinding, bekwaamheid, verfijning en robuustheid. Onder elke ‘dimensie’ vallen weer verschillende facetten.",
+      "Bepaal je persoonlijkheid via de merkarchetypes van Jung. De psycholoog Carl Gustav Jung gebruikte het begrip ‘archetype’ in zijn theorie over het menselijke binnenste. Hij geloofde dat er universele personages – archetypen – in het collectieve onbewuste van mensen zitten. En dus ook in merken! Er zijn twaalf bekende archetypes. Het internet zit er vol mee en wij gebruiken ze ook.",
+      "Gebruik het merkpersoonlijkheidsmodel van Aaker of de merkarchetypes van Jung in je interne en externe onderzoek.",
+      "Werk de merkpersoonlijkheid uit in begrijpelijke taal, duidelijke graphic of document in één pagina."
+     ],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Iets voor jou?",
+     "ps": [
+      "Nu weet je wat merkpersoonlijkheid is. En dat een organisatie er veel aan heeft als het die van zichzelf kent. Het is de onderliggende kracht van een merk. Al verandert de hele wereld, de merkpersoonlijkheid blijft hetzelfde. Niet helemaal dus. Voor grote of groeiende organisaties is de merkpersoonlijkheid vasthouden een flinke klus. Je wil het daarom omschrijven. Zodat je het kan gebruiken als gereedschap bij het maken van keuzes. Denk aan nieuwe mensen aannemen, producten ontwikkelen of zelfs je hele bedrijfsidee.",
+      "Benieuwd hoe dat voor jouw organisatie werkt? We praten graag met je verder. Bij Mandelo bepalen we de merkpersoonlijkheid als onderdeel van merkwaarden en merkstrategie. Daarna vertalen we haar naar een visuele identiteit, beeldtaal en tone of voice, zodat je merk overal hetzelfde karakter laat zien. Plan een kennismaking als je wilt sparren."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/author-d72c00a886.webp"
+  }
+ ]
+}

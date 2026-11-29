@@ -1,0 +1,539 @@
+{
+ "index": [],
+ "articles": [
+  {
+   "slug": "a-website-is-never-finished-ours-isnt-either",
+   "title": "A DCX is never finished. Ours isn’t either.",
+   "minutes": "4",
+   "date": "",
+   "authorAlt": "Portret van Theo van de Kamp, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/ac8009ba179f840de69d60f151cb105b.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "For years we have told clients that a website is never finished. Time to apply that to ourselves. Mandelo has a new website, a sharper story and a new way of presenting our services. In this article, you can read what has changed, and why."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Why now?",
+     "ps": [
+      "Our clients are changing. The questions we get are less and less about a single website or a new logo, and more and more about the whole. How do you make sure a brand delivers the same experience everywhere, from the first search to the customer portal? Our old story no longer fitted that. It described what we made, not what it delivers.",
+      "Our manifesto puts it like this: we are developers in development. Everything is a work in progress, including us. So we went back to the drawing board."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "From separate projects to DCX",
+     "ps": [
+      "At the heart of our new story is DCX: Digital Customer Experiences. A great experience is personal, effortless and a true reflection of your brand. With exactly the same attention to detail, whether customers meet you in person or online.",
+      "DCX is more than CX, UI or UX. It is the combination of everything that leads to that experience: belief in the brand, good design, good processes, the right technology and knowing what customers expect. None of those ingredients works in isolation."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "",
+     "ps": [],
+     "li": [],
+     "img": "https://mandelo.ams3.digitaloceanspaces.com/c8b0f970778e69f8efcb316df7bb3ccb.webp",
+     "imgAlt": "Vergaderruimte van Mandelo in Amersfoort",
+     "imgLocal": "/images/articles/en-inline-4a001c39c1.webp"
+    },
+    {
+     "h": "Four phases instead of a long list",
+     "ps": [
+      "Our old site had a long list of services. Now we have organised them into four phases that together show how a brand grows:",
+      "Not every client goes through all four. But the phases make clear where you stand and what the logical next step is."
+     ],
+     "li": [
+      "Strategy: the foundation. Brand strategy, positioning and knowing who your audiences are.",
+      "Brand: making the strategy visible, from brand concept to visual identity.",
+      "Digital: websites and platforms that deliver on the brand, from structure and UX to website development.",
+      "Growth: after launch we stay involved, with ongoing design, development and SEO and GEO."
+     ],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Digital made human",
+     "ps": [
+      "Technology changes fast. AI helps us research faster, iterate more and build smarter. But for us, AI is an accelerator, not a goal. Precisely now that everyone has the same technology, brand, creativity and individuality make the difference. That is why the technology stays behind the scenes, and what your customers see and feel becomes more human. We call it Digital made human."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Built the way we build for clients",
+     "ps": [
+      "We built the new site the same way we build for clients: on a headless foundation with Strapi and Next.js, with reusable building blocks we manage ourselves. Every service has its own page, the site is fully bilingual and every page and image has metadata for good findability. Here too: this is a beginning. We will keep building, testing and improving."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Curious what this means for your brand?",
+     "ps": [
+      "Want to know what a better digital experience looks like for your organisation? Read how we work in the Mandelo Methodology, or schedule an introduction. We are happy to think along with you."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/en-author-c3f704de8c.webp"
+  },
+  {
+   "slug": "zoom-in-zoom-out-connect-the-mandelo-methodology",
+   "title": "Zoom in, zoom out, connect: the Mandelo Methodology",
+   "minutes": "5",
+   "date": "",
+   "authorAlt": "Portret van Theo van de Kamp, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/ac8009ba179f840de69d60f151cb105b.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "A great digital experience feels effortless. But the more effortless it feels, the more work has gone on behind the scenes. We call that work the Mandelo Methodology: zoom in, zoom out, connect. This is what it looks like in practice."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zoom in: understand first",
+     "ps": [
+      "Every project starts by zooming in. On your goals, your customers and what they expect from you. We do not do that from behind a desk, but together with the people who carry the brand: the founder, the board or the marketing team.",
+      "In concrete terms, that means a brand or discovery session, desk research into your market and competitors and, where it helps, conversations with customers or employees. We capture what already works, what must stay and what can be improved. And we agree in advance on the criteria we will use to make choices. That way, the conversation is about direction, not taste."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Zoom out: the bigger picture",
+     "ps": [
+      "Then we zoom out. A brand is not only experienced on the homepage, but at every step of the customer journey: a search result, a proposal, a form, a customer portal or a phone call. We look at how brand, design, processes, systems and technology work together there, and where they get in each other's way.",
+      "This phase produces the customer journeys, the user flows and the structure of a website or platform. We often spot opportunities here that nobody expected. A connection with the CRM that saves manual work, or a brand architecture that brings order to a collection of brands."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "",
+     "ps": [],
+     "li": [],
+     "img": "https://mandelo.ams3.digitaloceanspaces.com/8c50ee2fa9e64d083aee429a4c1d0875.webp",
+     "imgAlt": "Drie collega's werken op de bank met laptops",
+     "imgLocal": "/images/articles/en-inline-bb4630b938.webp"
+    },
+    {
+     "h": "Connect: bringing everything together around the customer",
+     "ps": [
+      "Only once the bigger picture is clear do we start making. We connect the parts around the customer into one coherent experience. That might be a new visual identity, a website, a digital platform or the integrations that let systems talk to each other.",
+      "We work in clear steps, with two feedback rounds per phase. We build websites in a staging environment, so you can follow along as everything takes shape. Before launch, we train your team in managing the site, so you can carry on yourself."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "And then it really begins",
+     "ps": [
+      "A great digital experience is never finished. Customers change, technology changes and your organisation grows. That is why we zoom in again regularly after launch. Every quarter we schedule a meeting, at no extra cost, to look at what is going on and what will have the most impact. That way the methodology is not a one-off project, but a rhythm."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Want to get started yourself?",
+     "ps": [
+      "Three questions to start with, even without us:",
+      "Hard to answer? Then zooming in is a good first step. Schedule an introduction and we will look together at where you stand."
+     ],
+     "li": [
+      "Do you know what your customers expect from you, and have you ever asked them?",
+      "Where in your customer journey do people drop off, and do you know why?",
+      "Do your brand, your website and your systems work together, or does each sit on its own island?"
+     ],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/en-author-c3f704de8c.webp"
+  },
+  {
+   "slug": "how-we-transformed-into-a-branding-agency",
+   "title": "From websites to Digital Customer Experiences: how Mandelo changed",
+   "minutes": "4",
+   "date": "",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "In 2014, the Dutch paper train ticket became a thing of the past and the OV-chipkaart arrived. An idea that changed the way people travel. In the same year, Mandelo was founded. We saw brand identities and websites that could be better, and wanted to help organisations with a strong visual identity and website. A lot has changed since then. This is our story."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Starting with websites",
+     "ps": [
+      "In our first years, demand for websites was high. Design and development became our foundation, and over time we focused on them more and more."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "From website to brand",
+     "ps": [
+      "We soon noticed that clients needed more than a beautiful website. A strong story was often missing. The basics of web design became the norm, and organisations realised they needed a strong brand to reach their audience.",
+      "That was our moment. We told clients that their website is part of their complete brand, nothing more and nothing less. We started helping them with the foundation of their brand, and everything that follows. From brand strategy to development."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "People and culture",
+     "ps": [
+      "That change called for new people, in strategy, design and project management. Finding the right specialists is one of the hardest and most important things for an agency. In 2021 we moved to Amersfoort, where our Creative Lab is today. There, strategists, designers and developers work together around the same table. No long lines of communication: the people you talk to are also the people who make the work."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "And now: Digital Customer Experiences",
+     "ps": [
+      "The digital world has changed again. Customers expect a brand to deliver the same experience everywhere, online and offline. That is why today we work on DCX: Digital Customer Experiences. Personal, effortless and a true reflection of your brand.",
+      "We have organised our services into four phases: Strategy, Brand, Digital and Growth. From the brand foundation to websites, platforms and the growth that follows. Technology, and AI in particular, helps us work faster and smarter, but it is never the goal. What your customers see and feel should become more human. We call it Digital made human.",
+      "Read more about our new direction in A website is never finished. Ours isn't either., or explore all our services.",
+      "Ready for the next step with your brand? Schedule an introduction."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/en-author-d72c00a886.webp"
+  },
+  {
+   "slug": "front-end-developer-peter-vermaas-a-brand-led-approach-makes-my-work-more-refined",
+   "title": "Front-end developer Peter Vermaas: ‘A brand-led approach makes my work more refined’",
+   "minutes": "5",
+   "date": "",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "As a child, Peter Vermaas already knew which way his career would go: computers, the internet and websites. In 2018 he started as an intern at Mandelo, back then still in Putten. Eight years later, he is a front-end developer in our Creative Lab in Amersfoort. Over coffee, we talk about code, brands, a globe full of fishermen and techno."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Eight years at Mandelo. What is the biggest difference between then and now?",
+     "ps": [
+      "Almost everything. I started as an intern. Back then we worked with WordPress and built websites mostly from templates. Now we work headless, with Strapi as the CMS and Next.js for the website. That makes us much more flexible in the code and lets us build completely custom, interactive elements.",
+      "Our clients have changed too. We work for larger organisations and no longer make standalone websites, but digital experiences that fit a well-defined brand. That makes everything clearer and more logical. And larger clients ask for more interaction. That challenges us to keep expanding our skills."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "People sometimes call you a Creative Coder. What exactly do you do?",
+     "ps": [
+      "As a front-end developer, I translate design into interactive digital products, such as websites and platforms. A project starts with the structure: a sitemap, user flows and wireframes. Then our designers give the design colour, nuance and the final interactions. After that, it is up to me to make it tangible.",
+      "At Mandelo we work pixel perfect. I make sure every element is right and that the code is clean and lean, so other developers can easily build on it."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "For Fish Tales you made an interactive globe. How did that idea come about?",
+     "ps": [
+      "Fish Tales works directly with fishermen all over the world. Transparency is what the brand is built on. So you also want to show where the fish comes from. On the globe you can see exactly where the fishermen are, and the map takes you to their story.",
+      "That means transparency is no longer a word on the packaging, but something you can actually see and explore. It has become a story. Those are my favourite kind of projects: technology you do not notice, because you are caught up in the story."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "",
+     "ps": [],
+     "li": [],
+     "img": "https://mandelo.ams3.digitaloceanspaces.com/82b0f73708a1bcae9f3977fac4c60239.png",
+     "imgAlt": "Fish Tales: mobiele website met zee op de achtergrond",
+     "imgLocal": "/images/articles/en-inline-876fa30c12.webp"
+    },
+    {
+     "h": "",
+     "ps": [
+      "Curious about the result? Take a look at the Fish Tales case."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Why should developers work at an agency like Mandelo?",
+     "ps": [
+      "Because of the focus on quality. And the creative atmosphere and flexible way of working, of course. It is not about building as many websites as possible, but about making every project as good as it can be. Every brand has a digital story that needs to connect with its audience. You make sure every detail fits that story, and that approach makes your work very refined.",
+      "You are also often challenged to experiment with new techniques. Just like with that globe for Fish Tales."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "How do you develop your skills?",
+     "ps": [
+      "It is a daily process. When I come across a piece of code I do not know yet, I want to understand how it works and what it does. Making code as short and clear as possible is always a goal. What has always drawn me is animation and motion. It brings a brand identity to life and shows a brand’s personality."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "The digital world changes incredibly fast. How do you keep up?",
+     "ps": [
+      "The biggest changes often come from the development community itself. Developers share new scripts, solve bugs together and build tools for each other. You learn an enormous amount from that. The challenge stays the same: websites that are more interactive and faster at the same time."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "A practical one: how do you stay focused on all those details?",
+     "ps": [
+      "Techno all day, haha. That is how I create my own zone. Instrumental music helps me avoid distractions and prevent mistakes in the code. With my earbuds in, I also do not hear my colleagues’ discussions in the background.",
+      "\"Is that it?\" asks Peter, as he refills his black mug with coffee and gets back to work.",
+      "Would you like to work with Peter and the team on your digital experience? Schedule an introduction."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/en-author-d72c00a886.webp"
+  },
+  {
+   "slug": "brand-research-venture-from-vague-to-veracious-vision-with-iron-clad-insights",
+   "title": "Brand research: venture from vague to veracious vision with iron-clad insights",
+   "minutes": "4",
+   "date": "",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "The name says it all. In brand research, you examine a brand in relation to the target audience and other brands. In short, it's any type of research that gives you information on how a brand is performing. For example, brand research covers how well known your brand is and what associations people have with it. With the results, you have gold in your hands and there's work to be done."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Think before you start",
+     "ps": [
+      "Compare it to buying a first home. You do a lot of homework, because you're goint to spend a lot of money. Besides the home, you also study the current market, walk around the neighborhood and see what others think of it. It's the same in the brand world. Investing in the branding, marketing, and communication of your organization sounds like a good plan. But only if it's based on fact. Not assumptions. That's where brand research comes in.",
+      "Insights into how the target audience sees you and other brands, are like Messi for Argentina: valuable. Those insights specify the prospects and difficulties that your organisation faces. You no longer have to 'sense' how your brand is doing or doubt: 'What are all these efforts worth?' With the results of good research, the answer to that doubt is simple: more! No fingerspitzengefühl. Instead, a goal-oriented repositioning, rebranding, and new communication. That way, you take two confident steps forward. Instead of one hesitant one."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "How it works",
+     "ps": [
+      "During a brand research, we ask your target groups about your brand and those of your competitors. We do this through interviews and surveys. We ask empathetic questions, for example about the needs they have and the values they consider important, just to understand the target group better. Other questions are about aided and spontaneous awareness, consideration, and preferences. All those elements say something about the brand awareness, brand preference, and brand associations of you and your competitors. Valuable information, right?",
+      "It gets even better. With the scientifically approved protocol for measuring \"brand assets,\" we can even measure your corporate identity. A brand asset is anything that a brand can activate in the target audience's memory. Think of logos (Apple), slogans (Just Do It, Nike), packaging (Bottle, Dreft), colors (blue-yellow, IKEA), and jingles (Kama-jaja-jippie-jippiejee, Hornbach).",
+      "One by one we present the brand assets of the different brands to the target group. The respondents write down three brands for each brand asset. From that data, you get important information on which brand assets to keep, amplify, test, or discard. Thinking of a new corporate identity (rebranding)? Then this is what you need. In other words, brand research helps your organization with these three things:"
+     ],
+     "li": [
+      "Insights as input for a new brand strategy.",
+      "A baseline measurement so you can later on determine if the objectives of the new brand strategy, rebranding, and future communication campaigns have been met.",
+      "Determine if the new brand strategy and branding are resonating with your different target audiences."
+     ],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Something for your brand?",
+     "ps": [
+      "You now have an idea of what brand research is, and what it gives an organisation. At Mandelo, brand research is often the first step of a brand strategy or positioning. It makes sure choices are based on facts instead of assumptions. We also use it to map out audiences and customer journeys. Need a nudge? Schedule an introduction."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/en-author-d72c00a886.webp"
+  },
+  {
+   "slug": "the-ins-and-outs-of-a-strong-brand-personality",
+   "title": "The ins and outs of a strong brand personality",
+   "minutes": "5",
+   "date": "",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "Brands are like humans. They have - just like us - a personality: the core of who they are. Want to build a successful brand? Make sure what you do, communicate, and how you appear resonate with a well defined brand personality."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Personality of John Mayer",
+     "ps": [
+      "Take John Mayer, a well-known artist from the US, as an example. Since 1999, he has made nine albums. Almost all in a different genre, during different trends and at a different time. John Mayer himself also became a year older, of course. Everything changed, yet he remains so recognizable. There must be something the same, right? It is his personality. That's what makes him sing about the same themes a lot, tour with the (mostly) same people, and remain relevant in the changing music world.",
+      "Personality is what remains the same. What you are inside. You can say that John Mayer has a imaginative, sincere, and charming personality. Combined with his talents, upbringing, environment, and knowledge, they make him the celebrity we know. The personality of John Mayer makes you love him or hate him. Something in between is also okay. Interesting, because the same goes for brands."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Self-awareness as strongest weapon",
+     "ps": [
+      "Brands (organizations) consist of people with personalities. That mix of people - and thus personalities - forms a shared personality. It causes you to love them or hate them. Even if they make almost exactly the same product. It's what makes a brand so unique. Tony’s Chocolonely, for example, is extremely social, Nike a bit rebellious, ANWB the real friend of all, and the ASN bank is environmentally conscious.",
+      "Believe us, these brands (almost) never fake it until they make it. It's just there. Where? In the people who work there. Their personalities are generally close to each other. And if not, then they want to shape themselves according to the personality of the brand. That leads us to another point: how do employees know what the personality of a brand is? By defining it as a brand! In the form of a sketch, archetype, long story or three keywords, anything goes. As long as people can relate to it (or not).",
+      "\"Self-awareness is the beginning of all wisdom,\" also applies to the brand personality. You can streamline employees, reject them or select them with it. They don't say \"starting internally leads to winning externally\" for nothing. When employees know what the shared personality is, it helps a brand to better - and originally - express itself in communication, symbolism (e.g., house style) and behavior. On your own, it's sometimes already a challenge to have a strong personality - what we often mean is: to radiate. Not to mention for brands with dozens, hundreds or thousands of different employees."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "How to determine brand personality",
+     "ps": [
+      "We just mentioned it: it doesn't really matter how you determine the brand personality. There are, of course, many methods used. Here are some ideas to help you get started:"
+     ],
+     "li": [
+      "Determine the character (synonym) not from an ivory tower. Ask people within your organization how they see the personality of your brand.",
+      "Ask customers, strangers, friends, and family how they see the personality of your brand. They might even know your brand better than you know it.",
+      "Use the Aaker brand personality model. According to that model, based on good research, there are five dimensions of a brand personality to be determined: sincerity, excitement, competence, sophistication, and ruggedness. Under each \"dimension\", there are again different facets. Just Google it and you'll get an idea.",
+      "Determine your personality using Jung's brand archetypes. Psychologist Carl Gustav Jung used the concept of \"archetype\" in his theory of the human interior. He believed that there are universal characters - archetypes - in the collective unconscious of people. And therefore also in brands! There are twelve well-known archetypes. The internet is full of them and we use them too.",
+      "Use the Aaker brand personality model or Jung's brand archetypes in your internal and external research.",
+      "Develop the brand personality in understandable language, clear graphics, or a one-page document."
+     ],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Is this for you?",
+     "ps": [
+      "Now you know what brand personality is and how important it is for an organization to have a clear understanding of its own brand personality. It is the underlying force of a brand and remains the same even if the world changes. However, it can be a challenge for large or growing organizations to maintain their brand personality. That's why it's important to describe it so that you can use it as a tool when making decisions, such as hiring new employees, developing products, or even revising your entire business idea.",
+      "Curious how this works for your organisation? We would love to continue the conversation. At Mandelo, we define brand personality as part of brand values and brand strategy. We then translate it into a visual identity, imagery and tone of voice, so your brand shows the same character everywhere. Schedule an introduction if you would like to talk it through."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/en-author-d72c00a886.webp"
+  },
+  {
+   "slug": "insight-1",
+   "title": "How you become a valuable brand with identity",
+   "minutes": "5",
+   "date": "",
+   "authorAlt": "Portret van David Mouw, Mandelo",
+   "authorImg": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "blocks": [
+    {
+     "h": "",
+     "ps": [
+      "'Truly a club without identity.' Soul, charisma, call it whatever you want. As a football enthusiast, you may now and then hear such terms. There is no greater insult for a fan than your favorite club is getting mocked for having no identity. Because having no identity is even worse than having a bad one. With the latter, you can at least have an opinion. As you may have guessed, the same applies to brands."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Tiki-taka Barca",
+     "ps": [
+      "Let's say we ask you which soccer club speaks to you more: \"FC Barcelona or Paris Saint-Germain?\". Whether you follow soccer or not, you'd probably say \"Barca\". Worldwide, the Catalan club is one of the most popular soccer clubs. Why? Because of their consistent playing style: \"tiki-taka\" soccer. In short, attacking soccer with quick and short passes. None other than Johan Cruyff introduced that style in 1988. Teams with players such as Ronaldinho, Messi, and Neymar won the hearts of millions of people with beautiful game.",
+      "But there's more to spectacular play. You need good soccer players. FC Barcelona is known for training players from their own youth academy to become superstars. Think of the greatest soccer player ever: Lionel Messi. Or Xavi (also the Dutch one), Iniesta (painful), and Piqué (ex Shakira). Not a coincidence. A stream of excellence, ambition, teamwork, and consistency runs through the Catalan club. These values are part of the club's identity. Which is why we, and a hundred million others, are fans."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "What is brand identity?",
+     "ps": [
+      "One thing to note is that the identity of the FC Barcelona brand is not about the tiki-taka game. It's about the values that make it possible. Dion van der Spek explains this very clearly in this column. So what is brand identity then? First, let's clear up something. Because the term is often used for \"symbolism,\" also known as corporate identity or visual identity. Brand identity also includes your visual identity (symbolism). But just as important is what you do (behavior) and what you say (communication). These three things stem from your brand personality. Together, they form your brand identity, which you control with brand values.",
+      "If you look closely, you see certain values being reflected in a brand identity. Just like FC Barcelona. Brand values are things that a brand considers important. And unlike your personality, you can choose your brand values. For example, consider spontaneity. If that's your brand value, it means something for your communication, behavior, and symbolism. You want them to be infused with spontaneity. For example, unexpected guerrilla marketing would be a good fit for your brand. And a black-and-white visual identity? Not the best idea."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Dull as dishwater",
+     "ps": [
+      "As mentioned in the intro: having no identity is worse than having a bad one. There are a few problems when you don't have a clear brand identity. You don't know what your brand stands for. Your colleagues and you don't know what to focus on. Decisions are being made in all directions internally. And how do you think it will work externally? Anything but good. Being distinctive and recognizable doesn't work. As a result, the brand doesn't stick with your target audience, which is even worse. The result: your organization achieves less than it wants. You need brand values: the steering wheel of your brand identity.",
+      "Maybe your organization is doing well thanks to a good product, business plan, or catchy slogan. Great! But...success doesn't last forever. Don't worry, because even FC Barcelona went through some lean years. They made new choices based on their values and came back on top. This is happening now with coach Xavi, who is focusing on teamwork, giving youth a chance, and demanding excellence. So, if you have brand values but things aren't working, roll up your sleeves! Work from your brand values with every fiber of your organization. Then, your (brand) face will naturally regain its color."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Master your values",
+     "ps": [
+      "It is clear that brand values steer your brand identity. Together with the brand personality, they determine the communication, symbolism, and behavior of your brand. Then two more questions: 'What are good brand values and how do you come up with them?'. First the basics: they must be relevant, distinctive, and based on your own strengths. In addition, brand values should complement and reinforce each other. Trustworthy, responsible, and honest are therefore not good (combination of) brand values. Do you want more criteria? In the Dutch book 'Merkpositionering', Van Alsem & Kostelijk defined six excellent conditions. Here they are:"
+     ],
+     "li": [
+      "The brand really values the brand value. If only that were always the case.",
+      "The brand value encourages action.",
+      "Choices can be made based on the brand value.",
+      "The brand value transcends specific situations and is relevant to everyone in the organization.",
+      "Not all brand values are equally important. You can choose a favorite.",
+      "The combination of brand values determines the identity and guides the positioning of a brand. Each brand - if done correctly - has different brand values and makes different choices. Also in positioning!"
+     ],
+     "img": null,
+     "imgAlt": ""
+    },
+    {
+     "h": "Get started",
+     "ps": [
+      "To get started, before you criticize or praise brand values, you need good input. If you find this difficult, don't come up with them alone with people from management. Ask different types of employees, partners, and customers how they see it. Collect all possible brand values and select as you wish. Draw up a table and assess the brand values for relevance, distinctiveness, and own strength. Choose the best and make sure they reinforce each other. Go for three brand values. Why three? There are many articles about this, for example, this one on Frankwatching.",
+      "Whether it is a valuable article is for you to judge. It is definitely remarkable though. Do you find it interesting? We would love to continue the conversation with you. 'We' is Mandelo, a digital branding agency. It is no coincidence that we create brand strategies, visual identities and practical brand carriers. You know where to find us."
+     ],
+     "li": [],
+     "img": null,
+     "imgAlt": ""
+    }
+   ],
+   "authorLocal": "/images/articles/en-author-d72c00a886.webp"
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "h": 17095,
+ "valCards": [],
+ "teamUnique": [
+  {
+   "alt": "Portret van Theo van de Kamp, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/ac8009ba179f840de69d60f151cb105b.png",
+   "w": 286,
+   "local": "/images/team/person-c3f704de8c.webp",
+   "name": "Theo van de Kamp",
+   "role": "Founder"
+  },
+  {
+   "alt": "Portret van Yvonne Brouwer, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/8305c3d1006251c0312d3fe2b9436ed2.png",
+   "w": 286,
+   "local": "/images/team/person-85f1422380.webp",
+   "name": "Yvonne Brouwer",
+   "role": "Operations Manager"
+  },
+  {
+   "alt": "Portret van Carmen Rozendaal, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png",
+   "w": 286,
+   "local": "/images/team/person-1fb1fbea71.webp",
+   "name": "Carmen Rozendaal",
+   "role": "UX Designer"
+  },
+  {
+   "alt": "Portret van Rens Bruinekreeft, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png",
+   "w": 286,
+   "local": "/images/team/person-de16643858.webp",
+   "name": "Rens Bruinekreeft",
+   "role": "Digital Designer"
+  },
+  {
+   "alt": "Portret van Peter Vermaas, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/0d683125e717bb034ea42bb7253f9728.png",
+   "w": 286,
+   "local": "/images/team/person-7a7efa83b1.webp",
+   "name": "Peter Vermaas",
+   "role": "Developer"
+  },
+  {
+   "alt": "Portret van Dick Stijnen, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/dc505d55aa57bcc5f8486afa975cf4cf.png",
+   "w": 286,
+   "local": "/images/team/person-42b628139b.webp",
+   "name": "Dick Stijnen",
+   "role": "Service"
+  },
+  {
+   "alt": "Portret van Dyonne Sabel, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/dc08335e92e6cefc6e6adc370ad294de.png",
+   "w": 286,
+   "local": "/images/team/person-217ffff0f1.webp",
+   "name": "Dyonne Sabel",
+   "role": "Product Manager"
+  },
+  {
+   "alt": "Portret van Matthijs Zoet, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/4276dba4575e167e269769e0ce247f9c.png",
+   "w": 286,
+   "local": "/images/team/person-b538934f6f.webp",
+   "name": "Matthijs Zoet",
+   "role": "Brand Designer"
+  },
+  {
+   "alt": "Portret van Marianne, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/82a0a4bc2d08a77a477a5ecb3fdea4d4.png",
+   "w": 286,
+   "local": "/images/team/person-57e715a74c.webp",
+   "name": "Marianne",
+   "role": "Brand Designer"
+  },
+  {
+   "alt": "Portret van David Mouw, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "w": 286,
+   "local": "/images/team/person-d72c00a886.webp",
+   "name": "David Mouw",
+   "role": "Digital Marketeer"
+  },
+  {
+   "alt": "Portret van Jan-Barend den Ouden, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/61c9d2d074f94e9050c782b60426c113.png",
+   "w": 286,
+   "local": "/images/team/person-b84d1f0fa8.webp",
+   "name": "Jan-Barend den Ouden",
+   "role": "Developer"
+  },
+  {
+   "alt": "Portret van Eugene Cilliers, Mandelo",
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/cfabfb231aa2329e78127cc9fb529b54.png",
+   "w": 286,
+   "local": "/images/team/person-9b4728eab5.webp",
+   "name": "Eugene Cilliers",
+   "role": "Developer"
+  }
+ ],
+ "imgs": [
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png",
+   "alt": "Portret van Carmen Rozendaal, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-1fb1fbea71.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/dc505d55aa57bcc5f8486afa975cf4cf.png",
+   "alt": "Portret van Dick Stijnen, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-42b628139b.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/dc08335e92e6cefc6e6adc370ad294de.png",
+   "alt": "Portret van Dyonne Sabel, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-217ffff0f1.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/7b72074f7edc70b9bc071f4533fe7b0c.png",
+   "alt": "Portret van David Mouw, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-d72c00a886.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/61c9d2d074f94e9050c782b60426c113.png",
+   "alt": "Portret van Jan-Barend den Ouden, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-b84d1f0fa8.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/82a0a4bc2d08a77a477a5ecb3fdea4d4.png",
+   "alt": "Portret van Marianne, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-57e715a74c.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/4276dba4575e167e269769e0ce247f9c.png",
+   "alt": "Portret van Matthijs Zoet, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-b538934f6f.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/0d683125e717bb034ea42bb7253f9728.png",
+   "alt": "Portret van Peter Vermaas, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-7a7efa83b1.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png",
+   "alt": "Portret van Rens Bruinekreeft, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-de16643858.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/ac8009ba179f840de69d60f151cb105b.png",
+   "alt": "Portret van Theo van de Kamp, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-c3f704de8c.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/8305c3d1006251c0312d3fe2b9436ed2.png",
+   "alt": "Portret van Yvonne Brouwer, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-85f1422380.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/cfabfb231aa2329e78127cc9fb529b54.png",
+   "alt": "Portret van Eugene Cilliers, Mandelo",
+   "top": 1063,
+   "w": 56,
+   "h": 56,
+   "local": "/images/about/collage-9b4728eab5.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/c3dfa479055b10f225556a7c4da955b9.webp",
+   "alt": "Portret van Yvonne Brouwer, Mandelo",
+   "top": 1606,
+   "w": 470,
+   "h": 523,
+   "local": "/images/about/collage-938c88f3d7.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/2481bf1637014bf80305652cc458c631.webp",
+   "alt": "Collega's aan de vergadertafel bij Mandelo",
+   "top": 1738,
+   "w": 463,
+   "h": 328,
+   "local": "/images/about/collage-2f4efa3c8c.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/e886cb3b79a0a89bb48ebf132c6fe9d0.webp",
+   "alt": "Teamoverleg met laptop bij Mandelo",
+   "top": 1620,
+   "w": 531,
+   "h": 515,
+   "local": "/images/about/collage-b629a55771.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/9b66a4b544cd074aed928adbadf3a6b3.webp",
+   "alt": "Portret van David Mouw, Mandelo",
+   "top": 1649,
+   "w": 484,
+   "h": 535,
+   "local": "/images/about/collage-3c9fefb824.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/5b188c29f138daec6babaada4a2025f7.webp",
+   "alt": "Twee collega's aan het werk aan tafel",
+   "top": 1647,
+   "w": 542,
+   "h": 551,
+   "local": "/images/about/collage-84209ea0db.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/faf797852fce53359f9801f06bfb496f.webp",
+   "alt": "Teamoverleg aan tafel, van bovenaf gezien",
+   "top": 1604,
+   "w": 531,
+   "h": 515,
+   "local": "/images/about/collage-052dd9a2e9.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/d4d9df66d3ccf8c16170750fbe755f54.webp",
+   "alt": "Presentatie in de vergaderruimte van Mandelo",
+   "top": 1685,
+   "w": 590,
+   "h": 476,
+   "local": "/images/about/collage-4c3a00b220.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/6840f77a49634d8490068a262e9a7de9.webp",
+   "alt": "Twee collega's aan het werk aan tafel",
+   "top": 6784,
+   "w": 309,
+   "h": 417,
+   "local": "/images/about/collage-0cdde54d97.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/4f359dbf30c92692f24813b8a7137b20.webp",
+   "alt": "Presentatie in de vergaderruimte van Mandelo",
+   "top": 7108,
+   "w": 322,
+   "h": 425,
+   "local": "/images/about/collage-28e5c0307e.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/b877db872a41529d2e609e98c2d0eed9.webp",
+   "alt": "Teamoverleg met laptop bij Mandelo",
+   "top": 7117,
+   "w": 295,
+   "h": 408,
+   "local": "/images/about/collage-99d35b10dd.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/a7a130941d2cfef90da7401c9bf9d30d.webp",
+   "alt": "Twee collega's lachen samen buiten het kantoor",
+   "top": 10308,
+   "w": 169,
+   "h": 155,
+   "local": "/images/about/collage-faa96a44ac.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/be281e84b4e224a399304153897f9d26.webp",
+   "alt": "Collega's in overleg aan tafel",
+   "top": 10189,
+   "w": 225,
+   "h": 230,
+   "local": "/images/about/collage-60845374d5.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/22ed66faaf0ed1bdfb60526ae0b303ef.webp",
+   "alt": "Twee collega's werken samen aan een laptop",
+   "top": 10620,
+   "w": 107,
+   "h": 103,
+   "local": "/images/about/collage-d7b9b4869f.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/a7a130941d2cfef90da7401c9bf9d30d.webp",
+   "alt": "Twee collega's lachen samen buiten het kantoor",
+   "top": 10308,
+   "w": 169,
+   "h": 155,
+   "local": "/images/about/collage-faa96a44ac.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/be281e84b4e224a399304153897f9d26.webp",
+   "alt": "Collega's in overleg aan tafel",
+   "top": 10189,
+   "w": 225,
+   "h": 230,
+   "local": "/images/about/collage-60845374d5.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/22ed66faaf0ed1bdfb60526ae0b303ef.webp",
+   "alt": "Twee collega's werken samen aan een laptop",
+   "top": 10620,
+   "w": 107,
+   "h": 103,
+   "local": "/images/about/collage-d7b9b4869f.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/a7a130941d2cfef90da7401c9bf9d30d.webp",
+   "alt": "Twee collega's lachen samen buiten het kantoor",
+   "top": 10308,
+   "w": 169,
+   "h": 155,
+   "local": "/images/about/collage-faa96a44ac.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/be281e84b4e224a399304153897f9d26.webp",
+   "alt": "Collega's in overleg aan tafel",
+   "top": 10189,
+   "w": 225,
+   "h": 230,
+   "local": "/images/about/collage-60845374d5.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/22ed66faaf0ed1bdfb60526ae0b303ef.webp",
+   "alt": "Twee collega's werken samen aan een laptop",
+   "top": 10620,
+   "w": 107,
+   "h": 103,
+   "local": "/images/about/collage-d7b9b4869f.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/a7a130941d2cfef90da7401c9bf9d30d.webp",
+   "alt": "Twee collega's lachen samen buiten het kantoor",
+   "top": 10308,
+   "w": 169,
+   "h": 155,
+   "local": "/images/about/collage-faa96a44ac.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/be281e84b4e224a399304153897f9d26.webp",
+   "alt": "Collega's in overleg aan tafel",
+   "top": 10189,
+   "w": 225,
+   "h": 230,
+   "local": "/images/about/collage-60845374d5.webp"
+  },
+  {
+   "src": "https://mandelo.ams3.digitaloceanspaces.com/22ed66faaf0ed1bdfb60526ae0b303ef.webp",
+   "alt": "Twee collega's werken samen aan een laptop",
+   "top": 10620,
+   "w": 107,
+   "h": 103,
+   "local": "/images/about/collage-d7b9b4869f.webp"
+  }
+ ]
+}

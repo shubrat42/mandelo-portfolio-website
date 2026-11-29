@@ -1,0 +1,149 @@
+
+
+======== https://www.mandelo.agency/en/work/fish-tales ========
+
+H 7837
+Fish Tales
+
+Seafood with a story
+
+INTRODUCTION
+
+The popular seafood brand Fish Tales grew out of twenty years of travelling, fishing and cooking with remarkable fishing communities around the world. On his travels, culinary entrepreneur and author Bart van Olphen saw what goes well, but also what goes wrong. Overfishing and short-term thinking at the source. Fish that disappears from the wild does not simply come back. What emerged was not just another seafood brand, but part of a movement. The Seafood Revolution, with full transparency, direct collaboration with fishermen and one mission: fish for future generations. From MSC-certified tuna to salmon from small-scale fisheries, every product tells an honest story.
+
+As a B Corp-certified company, Fish Tales demonstrates this beyond the shelf too. This mission deserves an online presence at least as strong as the brand itself.
+
+CHALLENGE
+
+The existing Fish Tales website no longer matched the brand's ambitions. It was static, offered little interaction and left hardly any room to give the rich stories of fishermen, recipes and products the attention they deserve. That was the loss. Transparency is not something Fish Tales does on the side; it is what the brand is built on. A brand that knows its fishermen and shows where its fish comes from cannot afford a shop window that keeps quiet about it.
+
+This brand also calls for a different tone. In the seafood industry, every brand is sustainable, and the word appears on so many packages that it means little anymore. Fish Tales does not want to go along with that. No lecturing story about what goes wrong, but a site that shows positivity: good fish, good recipes and people who have made it their craft.
+
+At the same time, the site had to do more than tell a story. Consumers need to be able to find and buy their favourite products. The story must not get in the way of that step. Inspiration and sales had to come together in the same movement.
+
+SOLUTION
+
+Mandelo developed a complete online platform, built on a headless foundation with Strapi CMS. Beyond the functionality, the website has above all become more playful. Where the old environment only displayed information, the new one invites you to look around. Colour, motion and imagery do the work that plain text cannot: showing what the brand stands for, without explaining it.
+
+The story is central. Interactive pages bring the fishermen and their catch into view, and more than 150 recipes by Bart van Olphen and The Twisted Chef give the brand a place in the consumer's kitchen. Those recipes can be ordered directly through retailers including Albert Heijn and Jumbo.
+
+Sales run through a seamless Shopify integration, so inspiration and purchase are not two separate worlds. Thanks to the QR codes on the packaging, the story continues from shelf to screen: anyone holding a tin of tuna can see where it comes from.
+
+The result is a digital, dynamic environment in which the story behind the fish can be felt by a broad audience.
+
+Want to work on a brand or digital experience that moves people? Schedule an introduction
+ and we will explore what is possible together.
+
+TEAM
+OVERVIEW
+NEXT CASE
+RECO
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/0d683125e717bb034ea42bb7253f9728.png","alt":"Portret van Peter Vermaas, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png","alt":"Portret van Carmen Rozendaal, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/8c357865621d76996a6bb76527c36662.jpg","alt":"Fish Tales: productfotografie"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/34e0f41626980db30c23ca5058017c1d.jpg","alt":"Fish Tales: kleurenpalet van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/095bb16242aadc4bd07ebcce9f5bc2e6.jpg","alt":"Fish Tales: moodboard van de merkidentiteit"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/2289e7ace1a6dbe398a55618885789e9.jpg","alt":"Fish Tales: typografie van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/1d38e6181f67d370711cb7e2aea28040.jpg","alt":"Fish Tales: fotografie in de beeldtaal"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/37f1784bc1fb8d5a5f31ffd49fa138f5.jpg","alt":"Fish Tales: homepage op desktop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/a64dc892aa61d61478c9d5008dba0c1e.jpg","alt":"Fish Tales: homepage op mobiel"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/5172689d1f372ecd6bb77cb46bb4651f.jpg","alt":"Fish Tales: receptkaarten op de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/22e972475f0c1f5ab769545625b10048.jpg","alt":"Fish Tales: vissers aan boord van een schip"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/fd0717ba52e521950a8e9276808b18f7.jpg","alt":"Fish Tales: productpagina op desktop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/6a6f1035a59930d099c77bfc11367c3c.jpg","alt":"Fish Tales: productoverzicht op de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/095e1e2bfa40e9d303e47c14235ad76b.jpg","alt":"Fish Tales: productfotografie"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/b7de758a5d400fffa32541d977e30c78.jpg","alt":"Fish Tales: productpagina met recept"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/72a123598b5ebadc0327b0cd40abe26d.jpg","alt":"Fish Tales: productdetailpagina"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/65444648a516c6124f98811aead320a7.png","alt":"RECO: logo op donkergroene achtergrond"}]
+
+
+======== https://www.mandelo.agency/en/work/reco ========
+
+H 4560
+RECO
+INTRODUCTION
+
+RECO repairs vehicle damage for leasing companies, insurers, dealer groups and private customers. Twenty locations and more than four hundred craftspeople across the Netherlands. That scale came about through acquisitions. RECO includes established body repair companies, each with its own name, its own customers and its own place in the region. Many locations are also affiliated with national chains such as Schadenet or Glassdrive. RECO is a leader in the body repair industry. Not by shouting the loudest, but by proving it every day.
+
+CHALLENGE
+
+With the arrival of a new board came a question that had been around for some time. For years, RECO has been one of the most influential body repair companies in the country. The brand was lagging behind. That is how they came into contact with brand strategist Sjoerd, a partner of Mandelo.
+
+The ambition was clear: to show externally that RECO is an authority in vehicle repair and is visible in every region. But its own history stood in the way. Every acquisition brought its own name and identity. A tangle of names in which the whole remained invisible.
+
+And that affects more than business clients. RECO runs on craftsmanship, but the people who deliver it stayed out of sight. In a market where good body repairers are scarce, that is a problem.
+
+SOLUTION
+
+One identity was created for all locations, deliberately distinctive within the industry. The brand conveys trust as well as the innovation RECO is driving.
+
+From an R monogram to typography, from website to the (digital) presence of each location: everything comes together in one brand that matches RECO's position. A bold, characterful design language, supported by real photography of its own craftspeople. That makes visible the craftsmanship that previously stayed out of sight.
+
+Beyond the rebrand, RECO continues to grow together with Mandelo. As design and marketing partner, we remain involved in building brand recognition.
+
+Want to work on a brand or digital experience that moves people? Schedule an introduction
+ and we will explore what is possible together.
+
+TEAM
+OVERVIEW
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/db33e17e5a32ea4864ce884e6ca56388.png","alt":"Portret van Sem, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/4276dba4575e167e269769e0ce247f9c.png","alt":"Portret van Matthijs Zoet, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png","alt":"Portret van Carmen Rozendaal, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/5fbf0c74e50e7dd5dc953ae60f55f329.png","alt":"RECO: headerbeeld van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cbf289cdeba62dff2cded8e6a49891fd.png","alt":"RECO: medewerker aan het werk in de werkplaats"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/e1eed93d88711f975c7f5f219947246b.png","alt":"RECO: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/51eae12f60ae0b01d9857c5abef36bea.png","alt":"RECO: vestigingszoeker op een laptop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/feaf661ab8ce9a31cbc6e6356c8a390e.png","alt":"RECO: dienstenoverzicht op de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/be23d582f7f9249b22a8c12dc3677c31.png","alt":"RECO: medewerkers inspecteren een auto bij de vestiging"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/43fbe5f746a0bc96648c93efceee99bd.png","alt":"RECO: nieuwe huisstijl op een garagepand"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/951c3bb5d297a3ef698674d254fa86d7.png","alt":"RECO: klant bij een auto voor een RECO-vestiging"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/fa0e8999eab9360197abae632cd65bdd.png","alt":"RECO: informatieblokken uit de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/ced45f0a1d8ac9d974084aea03860ff6.png","alt":"Aerodynamics: coverbeeld van de case"}]
+
+
+======== https://www.mandelo.agency/en/work/aerodynamics ========
+
+H 5867
+Aerodynamics
+
+Smooth journeys. Private skies.
+
+INTRODUCTION
+
+Since 1986, Aerodynamics has been the first private jet broker in the Netherlands. Because the company does not own a fleet, its advice is not tied to any one type of aircraft. A small team, dedicated contacts and a mindset of taking every concern off the client's hands. Over forty years, that approach built a leading name in the industry, among both clients and partners, partly thanks to the high volume of flights it handles. A few years ago, the company passed to the second generation. All the knowledge came along, but the visual identity did not yet. That is where Mandelo came in.
+
+CHALLENGE
+
+The look of Aerodynamics still belonged to the previous generation: conservative and classic. The new owners are fresher and more direct. As they put their own stamp on the company, the gap between who the company was and how it presented itself became ever more visible. "Now that a younger generation is in charge, the old no longer quite matches the fresh approach we want to bring," says David Roosjen-Billet (co-owner, Aerodynamics).
+
+That was exactly the difficulty. The trust Aerodynamics has built with clients and partners over forty years is tied to an image they recognise. Renewal could not mean throwing everything overboard. The identity had to move with the second generation, without distancing itself from what made the company great. That challenge applied everywhere. Aerodynamics does not only show itself on its website, but at every moment a client encounters the company. The new identity had to convey the same feeling everywhere, from print to the first click online.
+
+Online, something else came into play. The old website mainly attracted visitors with one question: what does this actually cost? Those enquiries landed with the team that speaks to every client personally, while a large share were not yet considering a booking.
+
+SOLUTION
+
+Mandelo developed a new identity for Aerodynamics. A brand that suits the second generation, without detracting from a name that has stood for forty years. There is movement in it, because Aerodynamics is always looking ahead rather than flying on autopilot. At the same time, the look remains calm and exclusive. Exactly what you expect from a partner that takes care of everything.
+
+The new identity has been rolled out across all communication, so the brand conveys the same feeling everywhere. Part of this is a new website, which also solves the problem of price enquiries. With custom pricing functionality, visitors can see on the website roughly what a flight costs. The conversation only starts when interested parties are ready for it.
+
+Want to work on a brand or digital experience that moves people? Schedule an introduction
+ and we will explore what is possible together.
+
+TEAM
+OVERVIEW
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/4276dba4575e167e269769e0ce247f9c.png","alt":"Portret van Matthijs Zoet, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cfabfb231aa2329e78127cc9fb529b54.png","alt":"Portret van Eugene Cilliers, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/e3acd70e24bbb29920d67a1925e186ca.png","alt":"Aerodynamics: kleurenpalet van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/07d31073d961d53eeb730bd382fc4aaf.png","alt":"Aerodynamics: privéjets in het website-ontwerp"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/abbc2fa9e6cd946408907a4c1955f9f2.png","alt":"Aerodynamics: quote uit de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/e450c5d71af9518aa649afd44e059704.png","alt":"Aerodynamics: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/b832ab94f326c8b9aafea5ca03614ec3.png","alt":"Aerodynamics: pagina's van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/2ebe432308be7c5c1b236e726764a88f.jpg","alt":"Aerodynamics: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/5d55109c19d488675ca195341f048fa3.png","alt":"Aerodynamics: mobiele schermen van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cde0ec8113869cb8b1839264944528ef.png","alt":"Aerodynamics: merkbeeld in een vliegtuigraam"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/47e8d2720c5977a1c73e5415ba5f9442.jpg","alt":"Aerodynamics: website op mobiel"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/4df1c1bd0b8bfa6c5b513fdf56d39968.jpg","alt":"Aerodynamics: website op een laptop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cb23deeb6a073c33161d3036a8a3ae7e.png","alt":"The Body Clinic: coverbeeld van de case"}]
+
+
+======== https://www.mandelo.agency/en/work/body-clinic ========
+
+H 5214
+Body Clinic
+
+The clinic's quality, felt in every click
+
+INTRODUCTION
+
+For more than fifteen years, The Body Clinic has been a well-known name in botox, fillers, eyelid corrections and skincare. From twelve locations in the Netherlands, a team of professionals offers a wide range of treatments.
+
+With a score of 9.0 from more than 3,400 reviews, it is the highest-rated clinic in the country. That appreciation comes from somewhere. In an industry where it is easy to sell more than is needed, The Body Clinic puts ethics first: honest advice and treatments that stem from respect for the client.
+
+CHALLENGE
+
+Director Rob Reintjes had already had a brand identity developed. The foundation was there, but not yet complete enough for what The Body Clinic needs today. The design for the new website did not match it either. People considering a cosmetic treatment take a long time to orient themselves and have doubts. That calls for softness and trust, while the look must also be high-end and professional. Too clinical is off-putting; too soft undermines the expertise.
+
+The previous website went live in 2016 and was ahead of its time: rich in content, accessible and easy to use on mobile. So the new website could not be just another update. It had to be another step forward in quality, look and content. An online experience that reflects the same qualities as the clinic itself: personal attention, quality and accessibility, with room for the organisation's further growth.
+
+Then there was the scale. Twelve locations and a wide range of treatments generate a lot of information. Visitors needed to be able to find their way without getting lost. And alongside booking treatments, the website also had to support ordering and reordering products clearly. That is where Mandelo came in.
+
+SOLUTION
+
+With that in mind, Mandelo developed the existing brand identity further. The brand guide remained the starting point, adapted and supplemented with new elements that gave the identity enough room to work digitally.
+
+The website is built on a combination of experience and information using contemporary techniques. Those who are orienting themselves get calm and imagery. Those who want to know how a treatment works find the answer straight away. The large amount of content has been reorganised and brought together, so visitors immediately find what they are looking for per treatment and per location.
+
+The result is a website that looks high-end, modern and medically professional, while feeling warm and approachable. A cosmetic treatment is chosen carefully, so the structure and design are built around the questions visitors have along the way. Treatments, clinics, specialists and reviews each have a logical place, on desktop and mobile. Content and design work together to help visitors take the step to an appointment with confidence. Ordering and reordering products has its own clear route too.
+
+Behind the scenes, the website runs on Strapi as the central CMS and Next.js for the front end. The team updates content themselves and builds pages with reusable components. The technical set-up takes search visibility, multilingual content and future extensions into account, so the website can grow with The Body Clinic.
+
+The first conversations took place in August 2024. For more than a year after that, we worked closely with The Body Clinic's marketing team and their SEO partner. From the UX phase and first mock-ups to content, photo and video material and a carefully guided launch.
+
+Want to work on a brand or digital experience that moves people? Schedule an introduction
+ and we will explore what is possible together.
+
+TEAM
+OVERVIEW
+NEXT CASE
+Fish Tales
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/cfabfb231aa2329e78127cc9fb529b54.png","alt":"Portret van Eugene Cilliers, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/0d683125e717bb034ea42bb7253f9728.png","alt":"Portret van Peter Vermaas, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png","alt":"Portret van Carmen Rozendaal, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/61fe640b93739d5ff68e006a84d6a24a.jpg","alt":"The Body Clinic: logo in beeld"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/3e4ba14db505bc68193d946d1f1dbc67.jpg","alt":"The Body Clinic: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/723da40717972f21260464e183511089.jpg","alt":"The Body Clinic: iconenset van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/1e42b4eceae2ab722bfe0cafce19a278.jpg","alt":"The Body Clinic: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/59b7bdda854292bdac6b7294e01488d5.jpg","alt":"The Body Clinic: mobiele schermen van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/064745d53b6033a1d64d71295ad26e09.jpg","alt":"The Body Clinic: behandeling in de kliniek"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/b5f6fa6b65b5a271e520575b162f4244.jpg","alt":"The Body Clinic: teamfoto"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/46c6cdea38b00d6e8f07118e7f0cb810.jpg","alt":"The Body Clinic: still uit de teamvideo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/246cfbf63238bf5cfec293aadf64bf3e.jpg","alt":"The Body Clinic: website op een laptop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/739e08ca41b499a6f0ecf124454cf1c6.jpg","alt":"Fish Tales: coverbeeld van de case"}]

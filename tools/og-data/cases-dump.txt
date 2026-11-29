@@ -1,0 +1,149 @@
+
+
+======== https://www.mandelo.agency/werk/body-clinic ========
+
+H 5214
+Body Clinic
+
+De kwaliteit van de kliniek, voelbaar in elke klik
+
+INTRODUCTIE
+
+The Body Clinic is al ruim vijftien jaar een begrip in botox, fillers, ooglidcorrecties en huidverzorging. Vanuit twaalf locaties in Nederland werkt een team van professionals aan een breed aanbod behandelingen.
+
+Met een 9,0 en meer dan 3.400 beoordelingen is het de best gewaardeerde kliniek van het land. Die waardering komt ergens vandaan. In een branche waar makkelijk meer verkocht wordt dan nodig is, stelt The Body Clinic ethiek voorop: eerlijk advies en behandelingen die uit respect voor de cliënt voortkomen.
+
+UITDAGING
+
+Directeur Rob Reintjes had al een branding laten ontwikkelen. De basis stond, maar was nog niet compleet genoeg voor wat The Body Clinic vandaag nodig heeft. Ook het ontwerp voor de nieuwe website sloot daar niet op aan. Wie een cosmetische behandeling overweegt, oriënteert zich lang en twijfelt. Dat vraagt om zachtheid en vertrouwen, terwijl de uitstraling tegelijk high-end en professioneel moet zijn. Te klinisch schrikt af, te zacht ondermijnt de deskundigheid.
+
+De vorige website ging in 2016 live en was in die tijd vooruitstrevend: veel content, toegankelijk en goed bruikbaar op mobiel. De nieuwe website moest daarom geen gewone update worden, maar opnieuw een stap vooruit in kwaliteit, uitstraling en inhoud. Een online ervaring die dezelfde kwaliteiten uitstraalt als de kliniek zelf: persoonlijke aandacht, kwaliteit en toegankelijkheid, met ruimte voor de verdere groei van de organisatie.
+
+Daar kwam de omvang bij. Twaalf locaties en een breed behandelaanbod leveren veel informatie op. Bezoekers moesten hun weg kunnen vinden zonder te verdwalen. En naast het boeken van behandelingen moest de website ook het bestellen en herbestellen van producten helder ondersteunen. Zo kwam Mandelo in beeld.
+
+OPLOSSING
+
+Vanuit die gedachte heeft Mandelo de bestaande branding doorontwikkeld. De brandguide bleef het uitgangspunt, aangepast en aangevuld met nieuwe elementen die de identiteit genoeg ruimte gaven om digitaal te werken.
+
+De website is gebouwd op een combinatie van beleving en informatie met hedendaagse technieken. Wie zich oriënteert, krijgt rust en beeld. Wie wil weten hoe een behandeling werkt, vindt direct antwoord. De grote hoeveelheid content is opnieuw geordend en samengebracht, zodat bezoekers per behandeling en per locatie meteen vinden wat ze zoeken.
+
+Het resultaat is een website die high-end, modern en medisch professioneel oogt, en tegelijk warm en toegankelijk aanvoelt. Een cosmetische behandeling kies je zorgvuldig, dus structuur en ontwerp zijn ingericht op de vragen die bezoekers onderweg hebben. Behandelingen, klinieken, specialisten en ervaringen krijgen elk een logische plek, op desktop én mobiel. Zo helpen inhoud en design bezoekers om met vertrouwen de stap naar een afspraak te zetten. Ook het bestellen en herbestellen van producten heeft een eigen, heldere route.
+
+Achter de schermen draait de website op Strapi als centraal CMS en Next.js voor de frontend. Het team past zelf content aan en bouwt pagina's op met herbruikbare componenten. De technische opzet houdt rekening met vindbaarheid, meertaligheid en toekomstige uitbreidingen, zodat de website meegroeit met The Body Clinic.
+
+De eerste gesprekken vonden plaats in augustus 2024. Daarna werkten we ruim een jaar nauw samen met het marketingteam van The Body Clinic en hun SEO-partner. Van de UX-fase en de eerste mockups tot content, foto- en videomateriaal en een zorgvuldig begeleide livegang.
+
+Ook werken aan een merk of digitale ervaring die mensen raakt? Plan een kennismaking
+, dan kijken we samen wat er mogelijk is.
+
+TEAM
+OVERZICHT
+NEXT CASE
+Fish Tales
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/cfabfb231aa2329e78127cc9fb529b54.png","alt":"Portret van Eugene Cilliers, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png","alt":"Portret van Carmen Rozendaal, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/0d683125e717bb034ea42bb7253f9728.png","alt":"Portret van Peter Vermaas, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/61fe640b93739d5ff68e006a84d6a24a.jpg","alt":"The Body Clinic: logo in beeld"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/3e4ba14db505bc68193d946d1f1dbc67.jpg","alt":"The Body Clinic: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/723da40717972f21260464e183511089.jpg","alt":"The Body Clinic: iconenset van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/1e42b4eceae2ab722bfe0cafce19a278.jpg","alt":"The Body Clinic: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/59b7bdda854292bdac6b7294e01488d5.jpg","alt":"The Body Clinic: mobiele schermen van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/064745d53b6033a1d64d71295ad26e09.jpg","alt":"The Body Clinic: behandeling in de kliniek"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/b5f6fa6b65b5a271e520575b162f4244.jpg","alt":"The Body Clinic: teamfoto"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/46c6cdea38b00d6e8f07118e7f0cb810.jpg","alt":"The Body Clinic: still uit de teamvideo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/246cfbf63238bf5cfec293aadf64bf3e.jpg","alt":"The Body Clinic: website op een laptop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/739e08ca41b499a6f0ecf124454cf1c6.jpg","alt":"Fish Tales: coverbeeld van de case"}]
+
+
+======== https://www.mandelo.agency/werk/reco ========
+
+H 4560
+RECO
+INTRODUCTIE
+
+RECO herstelt autoschade voor leasemaatschappijen, verzekeraars, dealerholdings en particulieren. Twintig vestigingen, meer dan vierhonderd vakmensen, verspreid over Nederland. Die schaal ontstond door overnames. Onder RECO vallen gevestigde schadeherstelbedrijven. Elk met zijn eigen naam, eigen klanten en eigen plek in de regio. Daarnaast zijn veel vestigingen aangesloten bij landelijke ketens zoals Schadenet of Glassdrive. RECO is toonaangevend in de schadeherstelbranche. Niet door het hardst te roepen, maar door het elke dag te bewijzen.
+
+UITDAGING
+
+Met de komst van een nieuwe directie kwam de vraag op tafel die al langer speelde. RECO behoort al jaren tot de invloedrijkste schadeherstelbedrijven van het land. Het merk liep daarop achter. Zo kwamen zij in contact met merkstrateeg Sjoerd, partner van Mandelo.
+
+De ambitie was helder: extern laten zien dat RECO een autoriteit is in schadeherstel en zichtbaar is in elke regio. Alleen stond de eigen geschiedenis dat in de weg. Elke overname bracht een eigen naam en eigen identiteit mee. Een wirwar van benamingen waarin het geheel onzichtbaar bleef.
+
+En dat raakt meer dan de zakelijke klant. RECO draait op vakmanschap, maar de mensen die dat leveren bleven buiten beeld. In een markt waar goede schadeherstellers schaars zijn, is dat een probleem.
+
+OPLOSSING
+
+Er kwam één identiteit voor alle vestigingen, die zich bewust onderscheidt in de branche. Het merk straalt vertrouwen uit en tegelijk de vernieuwing waar RECO op stuurt.
+
+Van een R-monogram tot typografie, van website tot de (digitale) uitstraling per vestiging: alles komt samen in één merk dat past bij de positie die RECO heeft. Een uitgesproken, karaktervolle vormtaal, ondersteund door echte fotografie van eigen vakmensen. Zo wordt het vakmanschap zichtbaar dat eerder buiten beeld bleef.
+
+Naast de rebranding groeit RECO samen met Mandelo verder. Als design- en marketingpartner blijven we betrokken bij de opbouw van de merkherkenbaarheid.
+
+Ook werken aan een merk of digitale ervaring die mensen raakt? Plan een kennismaking
+, dan kijken we samen wat er mogelijk is.
+
+TEAM
+OVERZICHT
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/db33e17e5a32ea4864ce884e6ca56388.png","alt":"Portret van Sem, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/4276dba4575e167e269769e0ce247f9c.png","alt":"Portret van Matthijs Zoet, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png","alt":"Portret van Carmen Rozendaal, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/5fbf0c74e50e7dd5dc953ae60f55f329.png","alt":"RECO: headerbeeld van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cbf289cdeba62dff2cded8e6a49891fd.png","alt":"RECO: medewerker aan het werk in de werkplaats"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/e1eed93d88711f975c7f5f219947246b.png","alt":"RECO: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/51eae12f60ae0b01d9857c5abef36bea.png","alt":"RECO: vestigingszoeker op een laptop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/feaf661ab8ce9a31cbc6e6356c8a390e.png","alt":"RECO: dienstenoverzicht op de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/be23d582f7f9249b22a8c12dc3677c31.png","alt":"RECO: medewerkers inspecteren een auto bij de vestiging"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/43fbe5f746a0bc96648c93efceee99bd.png","alt":"RECO: nieuwe huisstijl op een garagepand"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/951c3bb5d297a3ef698674d254fa86d7.png","alt":"RECO: klant bij een auto voor een RECO-vestiging"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/fa0e8999eab9360197abae632cd65bdd.png","alt":"RECO: informatieblokken uit de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/ced45f0a1d8ac9d974084aea03860ff6.png","alt":"Aerodynamics: coverbeeld van de case"}]
+
+
+======== https://www.mandelo.agency/werk/fish-tales ========
+
+H 7837
+Fish Tales
+
+Seafood with a story
+
+INTRODUCTIE
+
+Het populaire vismerk Fish Tales komt voort uit twintig jaar reizen, vissen en koken met bijzondere visserijgemeenschappen over de hele wereld. Culinair ondernemer en auteur Bart van Olphen zag tijdens zijn reizen wat er goed gaat, maar ook wat er misgaat. Overbevissing en kortetermijndenken bij de bron. Vis die verdwijnt uit het wild, komt niet zomaar terug. Daaruit ontstond geen gewoon vismerk, maar een onderdeel van een beweging. The Seafood Revolution, met volledige transparantie, directe samenwerking met vissers en één missie: fish for future generations. Van MSC-gecertificeerde tonijn tot zalm uit kleinschalige visserijen, elk product vertelt een eerlijk verhaal.
+
+Als B Corp-gecertificeerd bedrijf maakt Fish Tales dat ook buiten het schap aantoonbaar. Deze missie verdient een online uitstraling die minstens zo sterk is als het merk zelf.
+
+UITDAGING
+
+De bestaande website van Fish Tales voldeed niet langer aan de ambities van het merk. De website was statisch, weinig interactief en bood nauwelijks ruimte om de rijke verhalen van vissers, recepten en producten echt de aandacht te geven die ze verdienen. Daar zat het verlies. Transparantie is niet iets wat Fish Tales erbij doet, het is waar het merk op gebouwd is. Wie de vissers kent en laat zien waar zijn vis vandaan komt, kan zich geen etalage veroorloven die dat verzwijgt.
+
+Bovendien vraagt dit merk om een andere toon. In de visindustrie is elk merk duurzaam, en het woord staat op zoveel verpakkingen dat het weinig meer zegt. Fish Tales wil daar niet in meegaan. Geen belerend verhaal over wat er misgaat, maar een site die positiviteit laat zien: goede vis, goede recepten en mensen die er hun vak van hebben gemaakt.
+
+Tegelijk moest de site meer doen dan vertellen. Consumenten moeten hun favoriete producten kunnen vinden en kopen. Het verhaal mag die stap niet in de weg zitten. Inspiratie en verkoop moesten in dezelfde beweging samenkomen.
+
+OPLOSSING
+
+Mandelo ontwikkelde een compleet online platform, gebouwd op een headless fundament met Strapi CMS. Naast de functionaliteit is de website vooral speelser geworden. Waar de oude omgeving puur alleen informatie toonde, nodigt de nieuwe uit om rond te kijken. Kleur, beweging en beeld doen het werk dat een simpele tekst niet doet: laten zien waar het merk voor staat, zonder het uit te leggen.
+
+Het verhaal staat centraal. Interactieve pagina's brengen de vissers en hun vangst in beeld, en meer dan 150 recepten van Bart van Olphen en The Twisted Chef geven het merk een plek in de keuken van de consument. Die recepten zijn direct te bestellen via onder meer Albert Heijn en Jumbo.
+
+Verkopen gaat via een naadloze Shopify-integratie, zodat inspiratie en aankoop niet twee gescheiden werelden zijn. Door de QR-codes op de verpakkingen loopt het verhaal door van het schap naar het scherm: wie een blik tonijn in handen heeft, ziet waar die vandaan komt.
+
+Het resultaat is een digitale en dynamische omgeving waarin het verhaal achter de vis voelbaar wordt voor een breed publiek
+
+Ook werken aan een merk of digitale ervaring die mensen raakt? Plan een kennismaking
+, dan kijken we samen wat er mogelijk is.
+
+TEAM
+OVERZICHT
+NEXT CASE
+RECO
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/d5ff198df21894b5c2172927d6b02320.png","alt":"Portret van Carmen Rozendaal, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/0d683125e717bb034ea42bb7253f9728.png","alt":"Portret van Peter Vermaas, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/8c357865621d76996a6bb76527c36662.jpg","alt":"Fish Tales: productfotografie"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/34e0f41626980db30c23ca5058017c1d.jpg","alt":"Fish Tales: kleurenpalet van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/095bb16242aadc4bd07ebcce9f5bc2e6.jpg","alt":"Fish Tales: moodboard van de merkidentiteit"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/2289e7ace1a6dbe398a55618885789e9.jpg","alt":"Fish Tales: typografie van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/1d38e6181f67d370711cb7e2aea28040.jpg","alt":"Fish Tales: fotografie in de beeldtaal"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/37f1784bc1fb8d5a5f31ffd49fa138f5.jpg","alt":"Fish Tales: homepage op desktop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/a64dc892aa61d61478c9d5008dba0c1e.jpg","alt":"Fish Tales: homepage op mobiel"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/5172689d1f372ecd6bb77cb46bb4651f.jpg","alt":"Fish Tales: receptkaarten op de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/22e972475f0c1f5ab769545625b10048.jpg","alt":"Fish Tales: vissers aan boord van een schip"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/fd0717ba52e521950a8e9276808b18f7.jpg","alt":"Fish Tales: productpagina op desktop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/6a6f1035a59930d099c77bfc11367c3c.jpg","alt":"Fish Tales: productoverzicht op de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/095e1e2bfa40e9d303e47c14235ad76b.jpg","alt":"Fish Tales: productfotografie"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/b7de758a5d400fffa32541d977e30c78.jpg","alt":"Fish Tales: productpagina met recept"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/72a123598b5ebadc0327b0cd40abe26d.jpg","alt":"Fish Tales: productdetailpagina"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/65444648a516c6124f98811aead320a7.png","alt":"RECO: logo op donkergroene achtergrond"}]
+
+
+======== https://www.mandelo.agency/werk/aerodynamics ========
+
+H 5867
+Aerodynamics
+
+Smooth journeys. Private skies.
+
+INTRODUCTIE
+
+Aerodynamics is sinds 1986 de eerste private jet broker van Nederland. Omdat het bedrijf geen eigen vloot bezit, is het advies niet gebonden aan één type toestel. Een klein team, vaste contactpersonen en de mentaliteit om de klant volledig te ontzorgen. Die aanpak leverde in veertig jaar een toonaangevende naam op binnen de branche, zowel bij klanten als bij partners, mede door het hoge volume dat er gedraaid wordt. Een paar jaar geleden ging het bedrijf over op de tweede generatie. Alle kennis ging mee, maar de visuele uitstraling nog niet. Daar kwam Mandelo in beeld.
+
+UITDAGING
+
+De uitstraling van Aerodynamics hoorde nog bij de vorige generatie: behoudend en klassiek. De nieuwe eigenaren zijn frisser en directer. Naarmate zij hun eigen draai aan het bedrijf gaven, werd het verschil tussen wie het bedrijf was en hoe het zich liet zien steeds zichtbaarder. "Nu jong meer de klok slaat, rijmt het oude niet meer helemaal met het frisse wat wij willen brengen”, aldus David Roosjen-Billet (Mede-eigenaar Aerodynamics).
+
+Daar zat meteen de moeilijkheid. Het vertrouwen dat Aerodynamics in veertig jaar bij klanten en partners heeft opgebouwd, zit vast aan een beeld dat zij herkennen. Vernieuwen mocht dus niet betekenen dat je alles overboord gooit. De identiteit moest meebewegen met de tweede generatie, zonder afstand te nemen van wat het bedrijf groot heeft gemaakt. Die opgave speelde overal. Aerodynamics laat zich niet alleen zien op de website, maar op elk moment dat een klant het bedrijf tegenkomt. De nieuwe identiteit moest op alle plekken hetzelfde uitstralen, van drukwerk tot de eerste klik online.
+
+Online kwam daar iets bij. De oude website trok vooral bezoekers met één vraag: wat kost dit eigenlijk? Die aanvragen kwamen binnen bij het team dat elke klant persoonlijk te woord staat, terwijl een groot deel nog geen boeking overwoog.
+
+OPLOSSING
+
+Mandelo ontwikkelde een nieuwe identiteit voor Aerodynamics. Een merk dat aansluit bij de tweede generatie, zonder afbreuk te doen aan de naam die er al veertig jaar staat. Er zit beweging in, omdat Aerodynamics continu vooruit kijkt in plaats van op de automatische piloot te draaien. Tegelijk blijft de uitstraling kalm en exclusief. Precies wat je verwacht van een partij die alles uit handen neemt.
+
+De nieuwe identiteit is doorgevoerd over alle communicatie, zodat het merk overal hetzelfde uitstraalt. Onderdeel daarvan is een nieuwe website, waarin ook het probleem van de prijsvragen is opgelost. Met een maatwerk prijs-functionaliteit zien bezoekers zelf al op de website wat een vlucht ongeveer kost. Het gesprek begint pas als geïnteresseerden er klaar voor zijn.
+
+Ook werken aan een merk of digitale ervaring die mensen raakt? Plan een kennismaking
+, dan kijken we samen wat er mogelijk is.
+
+TEAM
+OVERZICHT
+IMGS [{"src":"https://mandelo.ams3.digitaloceanspaces.com/4276dba4575e167e269769e0ce247f9c.png","alt":"Portret van Matthijs Zoet, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/351ad8f754bd914ae0ec8feb33de2d8a.png","alt":"Portret van Rens Bruinekreeft, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cfabfb231aa2329e78127cc9fb529b54.png","alt":"Portret van Eugene Cilliers, Mandelo"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/e3acd70e24bbb29920d67a1925e186ca.png","alt":"Aerodynamics: kleurenpalet van de huisstijl"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/07d31073d961d53eeb730bd382fc4aaf.png","alt":"Aerodynamics: privéjets in het website-ontwerp"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/abbc2fa9e6cd946408907a4c1955f9f2.png","alt":"Aerodynamics: quote uit de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/e450c5d71af9518aa649afd44e059704.png","alt":"Aerodynamics: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/b832ab94f326c8b9aafea5ca03614ec3.png","alt":"Aerodynamics: pagina's van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/2ebe432308be7c5c1b236e726764a88f.jpg","alt":"Aerodynamics: website op een smartphone"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/5d55109c19d488675ca195341f048fa3.png","alt":"Aerodynamics: mobiele schermen van de website"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cde0ec8113869cb8b1839264944528ef.png","alt":"Aerodynamics: merkbeeld in een vliegtuigraam"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/47e8d2720c5977a1c73e5415ba5f9442.jpg","alt":"Aerodynamics: website op mobiel"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/4df1c1bd0b8bfa6c5b513fdf56d39968.jpg","alt":"Aerodynamics: website op een laptop"},{"src":"https://mandelo.ams3.digitaloceanspaces.com/cb23deeb6a073c33161d3036a8a3ae7e.png","alt":"The Body Clinic: coverbeeld van de case"}]
