@@ -125,7 +125,8 @@ tools/                  scrape/audit/screenshot utilities (development only)
   with `GITHUB_PAGES=true`, copies `dist/index.html` to `dist/404.html` and publishes the
   artifact to GitHub Pages.
 - Deep links work: Pages serves `404.html`, which boots the same SPA bundle, and the
-  router resolves `/werk/body-clinic` from the full pathname.
+  router resolves `/werk/body-clinic` from the full pathname. Pages returns HTTP 404 for
+  that document even though the page renders, which is a Pages limitation for SPA routes.
 - Builds for Pages use `base = /mandelo-portfolio-website/`. The router strips that prefix
   when matching routes, internal links are prefixed at runtime, and public asset paths are
   rewritten at build time, so images and fonts load from the project subpath.
