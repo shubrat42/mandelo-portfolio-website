@@ -26,8 +26,14 @@ const caseMetaTitles: Record<string, string> = {
 import { enCaseBySlug, enServiceBySlug, enUpdateBySlug } from './pages/ogContentEn'
 import { SiteLangContext, localePath, switchLocalePath } from './pages/i18n'
 
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
+const withBase = (path: string) =>
+  path.startsWith('/') && BASE && path !== BASE && !path.startsWith(`${BASE}/`) ? BASE + path : path
+const stripBase = (pathname: string) =>
+  BASE && (pathname === BASE || pathname.startsWith(`${BASE}/`)) ? pathname.slice(BASE.length) || '/' : pathname
+
 const getPath = () => {
-  const path = window.location.pathname.replace(/\/+$/, '')
+  const path = stripBase(window.location.pathname).replace(/\/+$/, '')
   return path || '/'
 }
 
@@ -174,7 +180,7 @@ export default function App() {
           if (target) lenisRef.current?.scrollTo(target as HTMLElement | number, { offset: -40, duration: 1.25 })
         } else {
           if (href !== route) {
-            history.pushState({}, '', href)
+            history.pushState({}, '', withBase(href))
             setRoute(href)
           }
           window.scrollTo(0, 0)
@@ -196,7 +202,7 @@ export default function App() {
           }
 
           if (href !== route) {
-            history.pushState({}, '', href)
+            history.pushState({}, '', withBase(href))
             setRoute(href)
           }
           window.scrollTo(0, 0)
@@ -215,13 +221,33 @@ export default function App() {
   }, [navigate, route])
 
   useEffect(() => {
+    if (!BASE) return
+    const prefix = (value: string) =>
+      value.startsWith('/') && value !== BASE && !value.startsWith(`${BASE}/`) ? BASE + value : value
+    const fix = () => {
+      document.querySelectorAll<HTMLAnchorElement>('a[href^="/"]').forEach((anchor) => {
+        const href = anchor.getAttribute('href')
+        if (!href) return
+        const next = prefix(href)
+        if (next !== href) anchor.setAttribute('href', next)
+      })
+    }
+    fix()
+    const observer = new MutationObserver(fix)
+    observer.observe(document.body, { childList: true, subtree: true })
+    return () => observer.disconnect()
+  }, [])
+
+  useEffect(() => {
     const onClick = (event: MouseEvent) => {
       if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
       const element = event.target as Element | null
       const anchor = element?.closest('a[href]') as HTMLAnchorElement | null
       if (!anchor || anchor.target === '_blank' || anchor.hasAttribute('download')) return
-      const href = anchor.getAttribute('href')
-      if (!href || href === '#' || /^(https?:|mailto:|tel:)/.test(href)) return
+      const raw = anchor.getAttribute('href')
+      if (!raw) return
+      const href = stripBase(raw)
+      if (href === '#' || /^(https?:|mailto:|tel:)/.test(href)) return
       if (href.startsWith('#')) return
       if (!href.startsWith('/')) return
       event.preventDefault()

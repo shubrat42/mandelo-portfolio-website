@@ -21,7 +21,8 @@ with no CMS and no runtime dependencies beyond React and Lenis.
 | Routing | Lightweight history-based router in `src/App.tsx` |
 | Content | Local TypeScript data modules; all copy and imagery bundled |
 | Output | `dist/` — static HTML, CSS, JS, fonts and images |
-| Status | Feature-complete clone; production build passing |
+| Live URL | https://shubrat42.github.io/mandelo-portfolio-website/ |
+| Status | Feature-complete clone; deployed to production on every push |
 
 ## 2. Scope and fidelity
 
@@ -116,8 +117,19 @@ tools/                  scrape/audit/screenshot utilities (development only)
   chunk-size notice; all pages render without console errors.
 - Browser audits at 1440 px and 390 px across every NL and EN route: no broken images, no
   horizontal overflow, no console errors.
-- Deployment needs a static host with a SPA fallback (rewrite unknown paths to
-  `index.html`) so deep links such as `/werk/body-clinic` resolve directly.
+
+### Deployment
+
+- **Live:** https://shubrat42.github.io/mandelo-portfolio-website/
+- Every push to `main` triggers `.github/workflows/deploy.yml`, which installs, builds
+  with `GITHUB_PAGES=true`, copies `dist/index.html` to `dist/404.html` and publishes the
+  artifact to GitHub Pages.
+- Deep links work: Pages serves `404.html`, which boots the same SPA bundle, and the
+  router resolves `/werk/body-clinic` from the full pathname.
+- Builds for Pages use `base = /mandelo-portfolio-website/`. The router strips that prefix
+  when matching routes, internal links are prefixed at runtime, and public asset paths are
+  rewritten at build time, so images and fonts load from the project subpath.
+- Local development and `npm run build` without the flag still run at the domain root.
 
 ## 7. Known limitations
 
@@ -130,8 +142,8 @@ tools/                  scrape/audit/screenshot utilities (development only)
    interleaves more media and autoplays video.
 4. **Companial in English** — absent by design, matching the live site's missing English
    page.
-5. **Repository state** — the working tree has been developed without version control and
-   is now being brought under Git for production.
+5. **Deployment path** — the site is a GitHub Pages project site at a subpath; a custom
+   domain would allow a root-relative deployment without the base-path rewriting.
 
 ## 8. Next steps
 
@@ -139,7 +151,7 @@ tools/                  scrape/audit/screenshot utilities (development only)
 2. Convert case sidebars to accordions and interleave the full gallery in the mosaic.
 3. Compress and re-encode the portfolio imagery (WebP/AVIF) and split the JS bundle to cut
    the initial payload.
-4. Connect a static host with automatic deploys from the default branch.
+4. Attach a custom domain so the site can serve from the root path.
 
 ---
 
