@@ -1,0 +1,26 @@
+*Mandelo portfolio website*
+
+Status report — 29 November 2026
+
+A hand-built clone of mandelo.agency: React 19 + TypeScript + Vite 6, with Dutch and English routes, the original layout, typography, imagery, scroll motion and page transitions.
+
+*What it covers*
+• Homepage with hero, intro, selected work, methodology, technology and clients
+• 19 services per locale, plus the four work disciplines
+• Work canvas (20 tiles) and case pages: Body Clinic, RECO, Fish Tales, Aerodynamics, Companial (NL only)
+• Updates, about, contact, legal pages and an in-design 404
+• Full-screen menu, NL/EN switching with matching slugs, working anchor navigation
+
+*Production state*
+• TypeScript check and production build pass (bundle ~773 kB, 232 kB gzipped)
+• Audited at 1440 px and 390 px: no console errors, no broken images, no horizontal overflow
+• Source pushed to a private GitHub repo: shubrat42/mandelo-portfolio-website
+• Every commit auto-pushes to the remote
+
+*Open items*
+• Cookie-consent banner not reproduced yet
+• Case sidebars use anchor links instead of accordion panels
+• Case mosaics show static poster frames rather than autoplaying video
+• Live deployment pending a host: GitHub Pages needs a paid plan for private repos
+
+Full report: reports/Mandelo-portfolio-website.md
