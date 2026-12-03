@@ -38,7 +38,9 @@ Delivered:
 - **Services** — overview page with the four disciplines (Strategy, Brand, Digital, Growth)
   and 19 individual service pages per locale, each with sidebar anchors and a
   "more services" block.
-- **Work** — the `/werk` infinite-style canvas of 20 tiles in the original order, plus the
+- **Work** — the `/werk` canvas rebuilt like the original: four looping tile columns (two
+  below 768 px) that move at different speeds (`0.64`, `0.72`, `0.8`, `0.94`) with their
+  own starting offsets, driven by wheel or touch momentum that decays per frame. Plus the
   shared case-study template: sticky sidebar with anchors, image mosaic, team list and
   next-case link.
 - **Cases** — The Body Clinic, RECO, Fish Tales, Aerodynamics (NL + EN) and Companial

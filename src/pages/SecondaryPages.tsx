@@ -587,112 +587,174 @@ export function AboutPage() {
    Werk
 ------------------------------------------------------------------- */
 
+// Column speeds and starting offsets copied from the original work canvas.
+const WORK_SPEEDS = [0.64, 0.72, 0.8, 0.94]
+const WORK_OFFSETS = [0.6, 0.56, 0.63, 0.58]
+
+const seededRandom = (initial: number) => {
+  let seed = initial
+  return () => {
+    seed = (48271 * seed) % 0x7fffffff
+    if (seed <= 0) seed += 0x7ffffffe
+    return (seed - 1) / 0x7ffffffe
+  }
+}
+
+const workColumns = (tiles: typeof workTiles, count: number) => {
+  const perColumn = Math.min(Math.max(6, Math.ceil(tiles.length / count)), tiles.length)
+  return Array.from({ length: count }, (_, column) => {
+    const random = seededRandom(0x9e3779b1 * column + 40503)
+    const pool = [...tiles]
+    for (let i = pool.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(random() * (i + 1))
+      ;[pool[i], pool[j]] = [pool[j], pool[i]]
+    }
+    return pool.slice(0, perColumn)
+  })
+}
+
 export function WorkPage() {
   const lang = useSiteLang()
   const t = siteCopy[lang].work
   const tiles = lang === 'en' ? enWorkTiles : workTiles
   const canvasRef = useRef<HTMLDivElement>(null)
-  const cursorRef = useRef<HTMLDivElement>(null)
-  const state = useRef({ x: 0, y: 0, dx: 0, dy: 0, dragging: false, px: 0, py: 0, vx: 0, vy: 0 })
-  const [moved, setMoved] = useState(0)
+  const trackRefs = useRef<Array<HTMLDivElement | null>>([])
+  const groupRefs = useRef<Array<HTMLDivElement | null>>([])
+  const [columnCount, setColumnCount] = useState(() =>
+    typeof window !== 'undefined' && window.matchMedia('(min-width: 768px)').matches ? 4 : 2,
+  )
+
+  useEffect(() => {
+    const media = window.matchMedia('(min-width: 768px)')
+    const update = () => setColumnCount(media.matches ? 4 : 2)
+    update()
+    media.addEventListener('change', update)
+    return () => media.removeEventListener('change', update)
+  }, [])
+
+  const columns = useMemo(() => workColumns(tiles, columnCount), [tiles, columnCount])
+
+  const titles = useMemo(() => {
+    const map: Record<string, string> = {}
+    for (const tile of tiles) {
+      const slug = tile.href.split('/').pop() ?? ''
+      const detail = (lang === 'en' ? enCaseDetails : caseDetails).find((item) => item.slug === slug)
+      if (detail) map[slug] = detail.title
+    }
+    return map
+  }, [tiles, lang])
 
   useEffect(() => {
     const canvas = canvasRef.current
     if (!canvas) return
-    const s = state.current
-    const startY = () => (window.innerWidth < 1024 ? -window.scrollY : 0)
-    s.y = startY()
-    canvas.style.transform = `translate3d(${s.x}px, ${s.y}px, 0)`
+    const tracks = trackRefs.current.slice(0, columns.length)
+    const groups = groupRefs.current.slice(0, columns.length)
+    if (tracks.some((track) => !track) || groups.some((group) => !group)) return
 
-    const bounds = () => {
-      const width = canvas.scrollWidth
-      const height = canvas.scrollHeight
-      const maxX = Math.min(0, window.innerWidth - width)
-      const maxY = Math.min(0, window.innerHeight - height)
-      return { maxX, maxY }
+    const speeds = WORK_SPEEDS.slice(0, columns.length)
+    let heights: number[] = []
+    let positions: number[] = []
+    const gap = () => (window.innerWidth < 768 ? 8 : 16)
+
+    const measure = () => {
+      heights = groups.map((group) => (group ? group.offsetHeight + gap() : 0))
+      positions = heights.map((height, column) => -height * WORK_OFFSETS[column % WORK_OFFSETS.length])
+      tracks.forEach((track, column) => {
+        track?.style.setProperty('transform', `translate3d(0, ${positions[column]}px, 0)`)
+      })
     }
-    const clamp = () => {
-      const { maxX, maxY } = bounds()
-      s.x = Math.max(maxX, Math.min(0, s.x))
-      s.y = Math.max(maxY, Math.min(0, s.y))
-    }
-    const apply = () => { canvas.style.transform = `translate3d(${s.x}px, ${s.y}px, 0)` }
-    const onDown = (e: PointerEvent) => {
-      s.dragging = true
-      s.px = e.clientX; s.py = e.clientY
-      s.vx = 0; s.vy = 0
-      canvas.setPointerCapture(e.pointerId)
-      cursorRef.current?.classList.add('is-down')
-    }
-    const onMove = (e: PointerEvent) => {
-      cursorRef.current?.style.setProperty('--cx', `${e.clientX}px`)
-      cursorRef.current?.style.setProperty('--cy', `${e.clientY}px`)
-      if (!s.dragging) return
-      const dx = e.clientX - s.px
-      const dy = e.clientY - s.py
-      s.x += dx; s.y += dy
-      s.vx = dx; s.vy = dy
-      s.px = e.clientX; s.py = e.clientY
-      clamp(); apply(); setMoved(Math.abs(s.x - s.y))
-    }
-    const onUp = () => {
-      s.dragging = false
-      cursorRef.current?.classList.remove('is-down')
-      let vx = s.vx, vy = s.vy
-      const glide = () => {
-        if (s.dragging) return
-        vx *= 0.94; vy *= 0.94
-        if (Math.abs(vx) < 0.2 && Math.abs(vy) < 0.2) return
-        s.x += vx; s.y += vy
-        clamp(); apply()
-        requestAnimationFrame(glide)
+    measure()
+
+    let velocity = 0
+    let frame = 0
+    const tick = () => {
+      if (Math.abs(velocity) < 0.08) {
+        velocity = 0
+        frame = 0
+        return
       }
-      requestAnimationFrame(glide)
+      positions = positions.map((position, column) => {
+        const height = heights[column]
+        let next = position - velocity * speeds[column]
+        if (next <= -height) next += height
+        if (next > 0) next -= height
+        tracks[column]?.style.setProperty('transform', `translate3d(0, ${next}px, 0)`)
+        return next
+      })
+      velocity *= 0.94
+      frame = requestAnimationFrame(tick)
     }
-    const onWheel = (e: WheelEvent) => {
-      if (window.innerWidth < 1024) return
-      e.preventDefault()
-      s.x -= e.deltaX
-      s.y -= e.deltaY * 0.9
-      clamp(); apply()
+    const kick = () => { if (!frame) frame = requestAnimationFrame(tick) }
+
+    // Wheel adds momentum, each column advances by its own speed factor.
+    const onWheel = (event: WheelEvent) => {
+      velocity += event.deltaY * 0.04
+      kick()
     }
-    canvas.addEventListener('pointerdown', onDown)
-    window.addEventListener('pointermove', onMove)
-    window.addEventListener('pointerup', onUp)
-    canvas.addEventListener('wheel', onWheel, { passive: false })
-    window.addEventListener('resize', clamp)
+    let lastY = 0
+    const onTouchStart = (event: TouchEvent) => { lastY = event.touches[0]?.clientY ?? 0 }
+    const onTouchMove = (event: TouchEvent) => {
+      const y = event.touches[0]?.clientY ?? lastY
+      velocity += (lastY - y) * 0.25
+      lastY = y
+      kick()
+      event.preventDefault()
+    }
+
+    canvas.addEventListener('wheel', onWheel, { passive: true })
+    canvas.addEventListener('touchstart', onTouchStart, { passive: true })
+    canvas.addEventListener('touchmove', onTouchMove, { passive: false })
+    window.addEventListener('resize', measure)
+
     return () => {
-      canvas.removeEventListener('pointerdown', onDown)
-      window.removeEventListener('pointermove', onMove)
-      window.removeEventListener('pointerup', onUp)
+      if (frame) cancelAnimationFrame(frame)
       canvas.removeEventListener('wheel', onWheel)
-      window.removeEventListener('resize', clamp)
+      canvas.removeEventListener('touchstart', onTouchStart)
+      canvas.removeEventListener('touchmove', onTouchMove)
+      window.removeEventListener('resize', measure)
     }
-  }, [])
+  }, [columns])
 
   return (
     <main className="page page-work">
-      <div className="work-canvas" ref={canvasRef} aria-label={t.explore} data-moved={moved > 40 ? 'true' : 'false'}>
-        {tiles.map((tile, index) => (
-          <a
-            className="work-tile"
-            href={tile.href}
-            key={`${tile.href}-${index}`}
-            aria-label={`${tile.text.split('\n').pop()} — view project`}
-          >
-            <img src={tile.image} alt={`${tile.text.split('\n').pop()}: case cover`} loading={index < 6 ? 'eager' : 'lazy'} />
-            <div className="work-tile__tags">
-              {tile.text.split('\n').slice(0, 3).map((tag) => <span className="tag small-title-h6" key={tag}>{tag}</span>)}
+      <div className="work-canvas" ref={canvasRef} aria-label={t.explore}>
+        {columns.map((items, column) => (
+          <div className="work-column" key={`column-${column}`}>
+            <div className="work-column__track" ref={(node) => { trackRefs.current[column] = node }}>
+              {[0, 1].map((copy) => (
+                <div
+                  className="work-column__group"
+                  key={`copy-${copy}`}
+                  aria-hidden={copy === 1 ? true : undefined}
+                  ref={copy === 0 ? (node) => { groupRefs.current[column] = node } : undefined}
+                >
+                  {items.map((tile, index) => {
+                    const slug = tile.href.split('/').pop() ?? ''
+                    const title = titles[slug] ?? slug
+                    return (
+                      <a
+                        className="work-tile"
+                        href={tile.href}
+                        key={`${copy}-${tile.href}-${index}`}
+                        tabIndex={copy === 1 ? -1 : undefined}
+                        aria-label={`${title} — ${t.view}`}
+                        style={{ animationDelay: `${(column * 3 + index) * 55}ms` }}
+                      >
+                        <img src={tile.image} alt={`${title}: case cover`} loading={index < 3 ? 'eager' : 'lazy'} />
+                        <div className="work-tile__footer">
+                          <span className="small-title-h1">{title}</span>
+                          <span className="card-arrow"><ArrowIcon /></span>
+                        </div>
+                      </a>
+                    )
+                  })}
+                </div>
+              ))}
             </div>
-            <div className="work-tile__footer">
-              <span className="small-title-h1">{tile.text.split('\n').pop()}</span>
-              <span className="card-arrow"><ArrowIcon /></span>
-            </div>
-          </a>
+          </div>
         ))}
       </div>
       <div className="work-hint" aria-hidden="true">{t.hint}</div>
-      <div className="work-cursor" ref={cursorRef} aria-hidden="true">{t.view}</div>
     </main>
   )
 }

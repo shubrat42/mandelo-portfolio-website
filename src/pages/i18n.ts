@@ -143,7 +143,7 @@ export const siteCopy: Record<Lang, Copy> = {
       valuesEyebrow: 'Merkwaarden', valuesTitleA: 'Waar we', valuesTitleB: 'voor staan.', valuesLead: 'Drie overtuigingen die elke keuze bepalen.',
       team: 'Ons team', join: 'Word onderdeel van ons creatieve digital team', joinLink: 'Neem contact op',
     },
-    work: { hint: 'Sleep om te verkennen', view: 'View', explore: 'Werk canvas, sleep om te verkennen' },
+    work: { hint: 'Scroll om te verkennen', view: 'View', explore: 'Werk canvas, scroll om te verkennen' },
     updates: { all: 'Alle', inspiration: 'Inspiratie', read: 'min. leestijd', filter: 'Filter updates' },
     article: {
       back: 'Terug naar updates', by: 'Door', toc: 'In dit artikel',
@@ -198,7 +198,7 @@ export const siteCopy: Record<Lang, Copy> = {
       valuesEyebrow: 'Brand values', valuesTitleA: 'What we', valuesTitleB: 'stand for.', valuesLead: 'Three convictions that shape every choice.',
       team: 'Our team', join: 'Become part of our creative digital team', joinLink: 'Get in touch',
     },
-    work: { hint: 'Drag to explore', view: 'View', explore: 'Work canvas, drag to explore' },
+    work: { hint: 'Scroll to explore', view: 'View', explore: 'Work canvas, scroll to explore' },
     updates: { all: 'All', inspiration: 'Inspiration', read: 'min. read', filter: 'Filter updates' },
     article: {
       back: 'Back to updates', by: 'By', toc: 'In this article',
