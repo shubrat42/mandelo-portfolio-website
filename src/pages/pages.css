@@ -59,6 +59,17 @@
   animation: boardCardIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
   animation-delay: calc(0.06s + var(--board-i) * 0.035s);
 }
+/* Hold the page entrance until the preloader curtain has cleared. */
+.site.is-loading .page-display,
+.site.is-loading .updates-hero__title,
+.site.is-loading .article__title,
+.site.is-loading .legal-hero__title,
+.site.is-loading .page-hero__sub,
+.site.is-loading .page-serif,
+.site.is-loading .case-hero__sub,
+.site.is-loading .inline-media {
+  animation-play-state: paused;
+}
 
 .eyebrow {
   font-family: var(--font-narrow);
