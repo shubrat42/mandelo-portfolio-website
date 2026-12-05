@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import type { FormEvent, ReactNode } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
+import type { CSSProperties, FormEvent, ReactNode } from 'react'
 import { ArrowIcon, ExternalArrow } from '../components/Icons'
+import PortraitTrail from '../components/PortraitTrail'
 import Clients from '../components/Clients'
 import { disciplines } from './data'
 import { aboutContent, caseDetails, servicePages, updateEntries, workTiles } from './ogContent'
@@ -23,6 +24,14 @@ function Arrow() {
 
 function Pattern({ dark = false }: { dark?: boolean }) {
   return <div className={`page-hero__pattern ${dark ? 'is-dark' : ''}`} aria-hidden="true" />
+}
+
+function HeroWord({ word, index }: { word: string; index: number }) {
+  return (
+    <span className="about-hero__word-mask">
+      <span className="about-hero__word" style={{ '--i': index } as CSSProperties}>{word}</span>
+    </span>
+  )
 }
 
 const caseMeta: Record<Lang, Record<string, { subtitle: string; tags: string[]; year: string }>> = {
@@ -446,24 +455,62 @@ export function AboutPage() {
   const t = siteCopy[lang].about
   const data = lang === 'en' ? enAbout : aboutContent
   const collageRef = usePinProgress<HTMLDivElement>()
+  const heroRef = useRef<HTMLElement>(null)
+
+  useEffect(() => {
+    const hero = heroRef.current
+    if (!hero) return
+    let raf = 0
+    const update = () => {
+      raf = 0
+      const height = hero.offsetHeight || window.innerHeight
+      const progress = Math.min(1, Math.max(0, window.scrollY / height))
+      hero.style.setProperty('--hp', progress.toFixed(4))
+    }
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(update) }
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      cancelAnimationFrame(raf)
+    }
+  }, [])
 
   return (
     <main className="page page-about">
-      <section className="page-hero page-hero--dark">
-        <Pattern dark />
-        <div className="page-hero__center">
-          <h1 className="page-display page-display--hero page-display--light">
-            The people
-            <br />
-            behind
-            <span className="inline-media inline-media--about">
-              <img src="/images/pages/about-team.jpg" alt="Mandelo team in conversation" />
-            </span>
-            <br />
-            our magic
-          </h1>
-          <p className="page-serif page-hero__sub page-hero__sub--light">{t.sub}</p>
+      <section className="page-hero page-hero--dark about-hero" ref={heroRef}>
+        <div className="about-hero__stage">
+          <Pattern dark />
+          <div className="page-hero__center about-hero__content">
+            <h1 className="page-display page-display--hero page-display--light about-hero__title">
+              <span className="about-hero__line">
+                <span className="about-hero__word" style={{ '--i': 0 } as CSSProperties}>The</span>{' '}
+                <span className="about-hero__word" style={{ '--i': 1 } as CSSProperties}>people</span>
+              </span>
+              <span className="about-hero__line">
+                <span className="about-hero__word" style={{ '--i': 2 } as CSSProperties}>behind</span>
+                <span className="inline-media inline-media--about" data-cursor-dim="" style={{ '--i': 3 } as CSSProperties}>
+                  <img src="/images/pages/about-team.jpg" alt="Mandelo team in conversation" />
+                </span>
+              </span>
+              <span className="about-hero__line">
+                <span className="about-hero__word" style={{ '--i': 4 } as CSSProperties}>our</span>{' '}
+                <span className="about-hero__word" style={{ '--i': 5 } as CSSProperties}>magic</span>
+              </span>
+            </h1>
+            <p className="page-serif page-hero__sub page-hero__sub--light about-hero__sub">
+              {t.sub.split(' ').map((word, index) => (
+                <Fragment key={`${word}-${index}`}>
+                  <HeroWord word={word} index={23 + index} />{' '}
+                </Fragment>
+              ))}
+            </p>
+          </div>
+          <div className="about-hero__backdrop" aria-hidden="true" />
         </div>
+        <PortraitTrail people={data.team} hostRef={heroRef} />
       </section>
 
       <div className="page-sheet">
