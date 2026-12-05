@@ -753,8 +753,8 @@ export function WorkPage() {
             </div>
           </div>
         ))}
+        <div className="work-hint" aria-hidden="true">{t.hint}</div>
       </div>
-      <div className="work-hint" aria-hidden="true">{t.hint}</div>
     </main>
   )
 }
